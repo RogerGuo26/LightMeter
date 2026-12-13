@@ -1,0 +1,24 @@
+(version 1)
+
+# The display bodies stand at least 1.2 mm above the PCB. Only the matching
+# encoder terminal row enters each projected display courtyard. Limit the
+# front-side terminal projection to 0.5 mm high for 0.7 mm vertical clearance.
+(rule "Raised DS1 above SW1 terminal row"
+  (layer "F.Cu")
+  (condition "(A.Reference == 'DS1' && B.Reference == 'SW1') || (A.Reference == 'SW1' && B.Reference == 'DS1')")
+  (constraint courtyard_clearance (min -1mm)))
+
+(rule "Raised DS3 above SW2 terminal row"
+  (layer "F.Cu")
+  (condition "(A.Reference == 'DS3' && B.Reference == 'SW2') || (A.Reference == 'SW2' && B.Reference == 'DS3')")
+  (constraint courtyard_clearance (min -1mm)))
+
+# The only blind vias in this board are 0.10 mm laser vias on L4 to L3.
+# Use a 0.25 mm capture land with 0.075 mm nominal annulus, copper filled.
+(rule "L4-L3 filled laser microvia"
+  (condition "A.Type == 'Via' && A.Via_Type == 'Micro'")
+  (constraint via_diameter (min 0.25mm))
+  (constraint hole_size (min 0.10mm))
+  (constraint annular_width (min 0.075mm)))
+
+# HDI 1+2+1. Plate and fill the L2-L3 0.20 mm buried vias. The filled L3-L4 laser vias and the C1 via-in-pad require planarized lands.

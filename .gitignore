@@ -1,0 +1,23 @@
+/.cad-work/
+/.history/
+
+*.kicad_prl
+*.kicad_lck
+~*.lck
+*-backups/
+__pycache__/
+*.py[cod]
+
+/PIC Code/LightMeter.X/build/
+/PIC Code/LightMeter.X/nbproject/private/
+/PIC Code/LightMeter.X/nbproject/Makefile-local-*.mk
+/PIC Code/LightMeter.X/nbproject/Makefile-genesis.properties
+/PIC Code/LightMeter.X/mcc-manifest-autosave.yml
+
+# Keep the firmware image referenced by the programming instructions.
+/PIC Code/LightMeter.X/dist/*
+!/PIC Code/LightMeter.X/dist/default/
+/PIC Code/LightMeter.X/dist/default/*
+!/PIC Code/LightMeter.X/dist/default/production/
+/PIC Code/LightMeter.X/dist/default/production/*
+!/PIC Code/LightMeter.X/dist/default/production/LightMeter.X.production.hex

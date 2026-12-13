@@ -1,0 +1,40 @@
+{
+  "adapter PCB to housing": 0.0,
+  "adapter PCB to encoder bodies": 0.0,
+  "sockets to housing": 0.0,
+  "sockets to encoder bodies": 0.0,
+  "headers to housing": 0.0,
+  "headers to encoder bodies": 0.0,
+  "spacers to housing": 0.0,
+  "spacers to encoder bodies": 0.0,
+  "adapter PCB to display bodies": 0.0,
+  "spacers to socket tails": 0.0,
+  "spacers to male headers": 0.0,
+  "male pins to female housings": 0.0,
+  "solder tails to the battery PCB": 0.0,
+  "solder tails to housing": 0.0,
+  "adapter assembly rear insertion with 0.15 mm per-edge allowance": 0.0,
+  "display 1 rear insertion": 0.0,
+  "display 1 clearance to full dial rotation": 0.0,
+  "display 2 rear insertion": 0.0,
+  "display 2 clearance to full dial rotation": 0.0,
+  "display 3 rear insertion": 0.0,
+  "display 3 clearance to full dial rotation": 0.0,
+  "display recess (mm)": 0.5,
+  "adapter PCB dimensions (mm)": [
+    39.44,
+    16.55,
+    1.0
+  ],
+  "adapter underside above main PCB (mm)": 15.5,
+  "minimum PCB to shell clearance (mm)": 0.21,
+  "minimum rear insertion allowance to shell (mm)": 0.06,
+  "minimum spacer to socket tail clearance (mm)": 0.38,
+  "minimum display to turning dial clearance with package allowance (mm)": 0.26,
+  "socket insertion (mm)": 5.96,
+  "socket insertion with stack allowance (mm)": [
+    5.51,
+    6.41
+  ],
+  "pin tip to adapter underside (mm)": 1.53
+}

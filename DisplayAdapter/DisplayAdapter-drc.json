@@ -1,0 +1,938 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-11T12:19:42",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.7",
+    "schematic_parity": [],
+    "source": "DisplayAdapter.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 7 [/DS1_07_AN04] of DS1",
+                    "pos": {
+                        "x": 88.21,
+                        "y": 58.65
+                    },
+                    "uuid": "b5473131-2668-4fff-aeab-132394d4c1a9"
+                },
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 88.21,
+                        "y": 65.5
+                    },
+                    "uuid": "03fcabdb-1e9f-49d5-93f3-dba8c74d0a2d"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 8 [/DS1_08_AN05] of DS1",
+                    "pos": {
+                        "x": 88.21,
+                        "y": 61.19
+                    },
+                    "uuid": "3ed39d9c-f5fa-444c-b0bb-cba6f729ce97"
+                },
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 88.21,
+                        "y": 65.5
+                    },
+                    "uuid": "03fcabdb-1e9f-49d5-93f3-dba8c74d0a2d"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 9 [/DS1_09_K4] of DS1",
+                    "pos": {
+                        "x": 88.21,
+                        "y": 63.73
+                    },
+                    "uuid": "c9b6e2de-fa46-4654-ba0b-17bca1c836d7"
+                },
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 88.21,
+                        "y": 65.5
+                    },
+                    "uuid": "03fcabdb-1e9f-49d5-93f3-dba8c74d0a2d"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 10 [/DS1_10_AN03] of DS1",
+                    "pos": {
+                        "x": 88.21,
+                        "y": 66.27
+                    },
+                    "uuid": "b818ccc7-b258-48cc-a82e-b7b096e2ed44"
+                },
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 88.21,
+                        "y": 65.5
+                    },
+                    "uuid": "03fcabdb-1e9f-49d5-93f3-dba8c74d0a2d"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 11 [/DS1_11_K2] of DS1",
+                    "pos": {
+                        "x": 88.21,
+                        "y": 68.81
+                    },
+                    "uuid": "b26a0b33-a160-4d3b-8815-aaada8abef79"
+                },
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 88.21,
+                        "y": 65.5
+                    },
+                    "uuid": "03fcabdb-1e9f-49d5-93f3-dba8c74d0a2d"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 12 [/DS1_12_K1] of DS1",
+                    "pos": {
+                        "x": 88.21,
+                        "y": 71.35
+                    },
+                    "uuid": "385f307b-8f79-475e-88bc-d8dd02a0a9a5"
+                },
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 88.21,
+                        "y": 65.5
+                    },
+                    "uuid": "03fcabdb-1e9f-49d5-93f3-dba8c74d0a2d"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 1 [/DS1_01_AN01] of DS1",
+                    "pos": {
+                        "x": 80.59,
+                        "y": 58.65
+                    },
+                    "uuid": "1218cdf9-f16b-46af-8109-1c2c008f89aa"
+                },
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 80.59,
+                        "y": 65.5
+                    },
+                    "uuid": "19eee2bf-cbb6-4a4b-adc2-244656535cfc"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 2 [/DS1_02_K3] of DS1",
+                    "pos": {
+                        "x": 80.59,
+                        "y": 61.19
+                    },
+                    "uuid": "aa4c2960-f37d-4193-acec-644d030836b3"
+                },
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 80.59,
+                        "y": 65.5
+                    },
+                    "uuid": "19eee2bf-cbb6-4a4b-adc2-244656535cfc"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 3 [/DS1_03_AN02] of DS1",
+                    "pos": {
+                        "x": 80.59,
+                        "y": 63.73
+                    },
+                    "uuid": "7f9993f2-20e3-4cb4-b6c7-144bd0a0f670"
+                },
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 80.59,
+                        "y": 65.5
+                    },
+                    "uuid": "19eee2bf-cbb6-4a4b-adc2-244656535cfc"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 4 [/DS1_04_K5] of DS1",
+                    "pos": {
+                        "x": 80.59,
+                        "y": 66.27
+                    },
+                    "uuid": "0b0d16dd-3d60-4a40-9dc9-70f091584884"
+                },
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 80.59,
+                        "y": 65.5
+                    },
+                    "uuid": "19eee2bf-cbb6-4a4b-adc2-244656535cfc"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 5 [/DS1_05_K6] of DS1",
+                    "pos": {
+                        "x": 80.59,
+                        "y": 68.81
+                    },
+                    "uuid": "36d163f5-bcb6-421b-ac0a-600ba55a18cf"
+                },
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 80.59,
+                        "y": 65.5
+                    },
+                    "uuid": "19eee2bf-cbb6-4a4b-adc2-244656535cfc"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 6 [/DS1_06_K7] of DS1",
+                    "pos": {
+                        "x": 80.59,
+                        "y": 71.35
+                    },
+                    "uuid": "7e4e36d3-00b7-4f9c-80db-d3cf357558bb"
+                },
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 80.59,
+                        "y": 65.5
+                    },
+                    "uuid": "19eee2bf-cbb6-4a4b-adc2-244656535cfc"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 1 [/DS2_01_AN06] of DS2",
+                    "pos": {
+                        "x": 93.69,
+                        "y": 58.65
+                    },
+                    "uuid": "e615d7a7-3666-45cc-8f24-31641fccba02"
+                },
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 93.69,
+                        "y": 65.5
+                    },
+                    "uuid": "49e72c50-7b45-4027-a192-a58bd71c5d5a"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 2 [/DS2_02_K3] of DS2",
+                    "pos": {
+                        "x": 93.69,
+                        "y": 61.19
+                    },
+                    "uuid": "3493d0db-aee9-47cc-ab15-7667ab190f93"
+                },
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 93.69,
+                        "y": 65.5
+                    },
+                    "uuid": "49e72c50-7b45-4027-a192-a58bd71c5d5a"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 3 [/DS2_03_AN07] of DS2",
+                    "pos": {
+                        "x": 93.69,
+                        "y": 63.73
+                    },
+                    "uuid": "25e95cb2-0784-4581-815d-891174b4ee76"
+                },
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 93.69,
+                        "y": 65.5
+                    },
+                    "uuid": "49e72c50-7b45-4027-a192-a58bd71c5d5a"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 4 [/DS2_04_K5] of DS2",
+                    "pos": {
+                        "x": 93.69,
+                        "y": 66.27
+                    },
+                    "uuid": "6ea0f624-6fbc-46f4-9959-e388975ad1c7"
+                },
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 93.69,
+                        "y": 65.5
+                    },
+                    "uuid": "49e72c50-7b45-4027-a192-a58bd71c5d5a"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 5 [/DS2_05_K6] of DS2",
+                    "pos": {
+                        "x": 93.69,
+                        "y": 68.81
+                    },
+                    "uuid": "7fbe1d32-4b9a-4d68-8793-c919f80ae7dc"
+                },
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 93.69,
+                        "y": 65.5
+                    },
+                    "uuid": "49e72c50-7b45-4027-a192-a58bd71c5d5a"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 6 [/DS2_06_K7] of DS2",
+                    "pos": {
+                        "x": 93.69,
+                        "y": 71.35
+                    },
+                    "uuid": "01c16891-bcdb-4f60-9954-d95d8476300b"
+                },
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 93.69,
+                        "y": 65.5
+                    },
+                    "uuid": "49e72c50-7b45-4027-a192-a58bd71c5d5a"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 7 [/DS2_07_AN09] of DS2",
+                    "pos": {
+                        "x": 101.31,
+                        "y": 58.65
+                    },
+                    "uuid": "98c3926f-f286-46ab-94aa-d242a7e6f354"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 101.31,
+                        "y": 65.5
+                    },
+                    "uuid": "b1c18687-9380-48ee-8b31-5fb889b0ff64"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 8 [/DS2_08_AN10] of DS2",
+                    "pos": {
+                        "x": 101.31,
+                        "y": 61.19
+                    },
+                    "uuid": "4a1a499f-185a-409d-b2e9-5cbf71e82a55"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 101.31,
+                        "y": 65.5
+                    },
+                    "uuid": "b1c18687-9380-48ee-8b31-5fb889b0ff64"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 9 [/DS2_09_K4] of DS2",
+                    "pos": {
+                        "x": 101.31,
+                        "y": 63.73
+                    },
+                    "uuid": "c193f559-4c65-494e-815f-c863fb983233"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 101.31,
+                        "y": 65.5
+                    },
+                    "uuid": "b1c18687-9380-48ee-8b31-5fb889b0ff64"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 10 [/DS2_10_AN08] of DS2",
+                    "pos": {
+                        "x": 101.31,
+                        "y": 66.27
+                    },
+                    "uuid": "17ab7eaa-5a4e-4796-9278-7c19dbbef74a"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 101.31,
+                        "y": 65.5
+                    },
+                    "uuid": "b1c18687-9380-48ee-8b31-5fb889b0ff64"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 11 [/DS2_11_K2] of DS2",
+                    "pos": {
+                        "x": 101.31,
+                        "y": 68.81
+                    },
+                    "uuid": "00592a68-47d8-4ca4-bbe4-4daae2b23b58"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 101.31,
+                        "y": 65.5
+                    },
+                    "uuid": "b1c18687-9380-48ee-8b31-5fb889b0ff64"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 12 [/DS2_12_K1] of DS2",
+                    "pos": {
+                        "x": 101.31,
+                        "y": 71.35
+                    },
+                    "uuid": "f09382c2-8b9d-4309-9a29-720dbdcd1513"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 101.31,
+                        "y": 65.5
+                    },
+                    "uuid": "b1c18687-9380-48ee-8b31-5fb889b0ff64"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 7 [/DS3_07_AN14] of DS3",
+                    "pos": {
+                        "x": 114.41,
+                        "y": 58.65
+                    },
+                    "uuid": "cd3f8638-3628-4ea1-9258-029b19672e55"
+                },
+                {
+                    "description": "Footprint J6",
+                    "pos": {
+                        "x": 114.41,
+                        "y": 65.5
+                    },
+                    "uuid": "6bbf9413-639c-4ded-adaa-5b2ea2f51287"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 8 [/DS3_08_AN15] of DS3",
+                    "pos": {
+                        "x": 114.41,
+                        "y": 61.19
+                    },
+                    "uuid": "39402355-d55d-4a13-b663-9d6d7898d804"
+                },
+                {
+                    "description": "Footprint J6",
+                    "pos": {
+                        "x": 114.41,
+                        "y": 65.5
+                    },
+                    "uuid": "6bbf9413-639c-4ded-adaa-5b2ea2f51287"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 9 [/DS3_09_K4] of DS3",
+                    "pos": {
+                        "x": 114.41,
+                        "y": 63.73
+                    },
+                    "uuid": "e29c7211-49af-41e1-b4e7-6ea37ab618a0"
+                },
+                {
+                    "description": "Footprint J6",
+                    "pos": {
+                        "x": 114.41,
+                        "y": 65.5
+                    },
+                    "uuid": "6bbf9413-639c-4ded-adaa-5b2ea2f51287"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 10 [/DS3_10_AN13] of DS3",
+                    "pos": {
+                        "x": 114.41,
+                        "y": 66.27
+                    },
+                    "uuid": "ff9029c1-d0f2-45a2-90d9-588dd5c07e06"
+                },
+                {
+                    "description": "Footprint J6",
+                    "pos": {
+                        "x": 114.41,
+                        "y": 65.5
+                    },
+                    "uuid": "6bbf9413-639c-4ded-adaa-5b2ea2f51287"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 11 [/DS3_11_K2] of DS3",
+                    "pos": {
+                        "x": 114.41,
+                        "y": 68.81
+                    },
+                    "uuid": "c953e2ff-97cd-4a63-953f-da3234204fa5"
+                },
+                {
+                    "description": "Footprint J6",
+                    "pos": {
+                        "x": 114.41,
+                        "y": 65.5
+                    },
+                    "uuid": "6bbf9413-639c-4ded-adaa-5b2ea2f51287"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 12 [/DS3_12_K1] of DS3",
+                    "pos": {
+                        "x": 114.41,
+                        "y": 71.35
+                    },
+                    "uuid": "caf77a7c-e85c-408c-b005-f32cd77beac8"
+                },
+                {
+                    "description": "Footprint J6",
+                    "pos": {
+                        "x": 114.41,
+                        "y": 65.5
+                    },
+                    "uuid": "6bbf9413-639c-4ded-adaa-5b2ea2f51287"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 1 [/DS3_01_AN11] of DS3",
+                    "pos": {
+                        "x": 106.79,
+                        "y": 58.65
+                    },
+                    "uuid": "1d59248f-147c-499b-87bb-c35b670b6cff"
+                },
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 106.79,
+                        "y": 65.5
+                    },
+                    "uuid": "6e348024-2ff6-4748-afbf-5af3551dead0"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 2 [/DS3_02_K3] of DS3",
+                    "pos": {
+                        "x": 106.79,
+                        "y": 61.19
+                    },
+                    "uuid": "45ca4152-2b26-4483-a064-9a2338e70585"
+                },
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 106.79,
+                        "y": 65.5
+                    },
+                    "uuid": "6e348024-2ff6-4748-afbf-5af3551dead0"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 3 [/DS3_03_AN12] of DS3",
+                    "pos": {
+                        "x": 106.79,
+                        "y": 63.73
+                    },
+                    "uuid": "38f3203a-1bea-415f-9d46-58a76ce23245"
+                },
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 106.79,
+                        "y": 65.5
+                    },
+                    "uuid": "6e348024-2ff6-4748-afbf-5af3551dead0"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 4 [/DS3_04_K5] of DS3",
+                    "pos": {
+                        "x": 106.79,
+                        "y": 66.27
+                    },
+                    "uuid": "03507287-951a-46a8-8cdf-4d4f5f409fb9"
+                },
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 106.79,
+                        "y": 65.5
+                    },
+                    "uuid": "6e348024-2ff6-4748-afbf-5af3551dead0"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 5 [/DS3_05_K6] of DS3",
+                    "pos": {
+                        "x": 106.79,
+                        "y": 68.81
+                    },
+                    "uuid": "d9e99bb8-fc17-4393-9805-2d945f775bc9"
+                },
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 106.79,
+                        "y": 65.5
+                    },
+                    "uuid": "6e348024-2ff6-4748-afbf-5af3551dead0"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "comment": "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket.",
+            "description": "PTH inside courtyard",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PTH pad 6 [/DS3_06_K7] of DS3",
+                    "pos": {
+                        "x": 106.79,
+                        "y": 71.35
+                    },
+                    "uuid": "fc92aed1-4792-47f2-a63b-3d0a2fd4268a"
+                },
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 106.79,
+                        "y": 65.5
+                    },
+                    "uuid": "6e348024-2ff6-4748-afbf-5af3551dead0"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        }
+    ]
+}

@@ -1,0 +1,1896 @@
+(kicad_sch (version 20250114) (generator "eeschema")
+  (uuid "6ad9b182-6e15-46e1-9ee1-057ac75748ce") (paper "A3")
+  (title_block (title "LightMeter  |  Film camera exposure meter") (rev "0.2"))
+  (lib_symbols (symbol "Mechanical:MountingHole"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "H"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 0 3.175 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "mounting hole"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "MountingHole*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "MountingHole_0_1"
+			(circle
+				(center 0 0)
+				(radius 1.27)
+				(stroke
+					(width 1.27)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "LightMeter:PIC18F57Q43" (pin_names (offset 0.508)) (in_bom yes) (on_board yes)
+		(property "Reference" "U" (at 0.0000 33.0200 0) (effects (font (size 1.143 1.143))))
+		(property "Value" "PIC18F57Q43-I/PT" (at 0.0000 -33.0200 0) (effects (font (size 1.143 1.143))))
+		(property "Footprint" "Package_QFP:TQFP-48_7x7mm_P0.5mm" (at 0.0000 0.0000 0) (effects (font (size 1.143 1.143)) (hide yes)))
+		(property "Datasheet" "https://www.microchip.com/en-us/product/PIC18F57Q43" (at 0.0000 0.0000 0) (effects (font (size 1.143 1.143)) (hide yes)))
+		(symbol "PIC18F57Q43_0_1" (rectangle (start -17.78 31.75) (end 17.78 -31.75) (stroke (width 0.254) (type default)) (fill (type background))))
+		(symbol "PIC18F57Q43_1_1"
+			(pin bidirectional line (at -20.3200 29.2100 0) (length 2.54) (name "RC7" (effects (font (size 1.016 1.016)))) (number "1" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at -20.3200 26.6700 0) (length 2.54) (name "RD4" (effects (font (size 1.016 1.016)))) (number "2" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at -20.3200 24.1300 0) (length 2.54) (name "RD5" (effects (font (size 1.016 1.016)))) (number "3" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at -20.3200 21.5900 0) (length 2.54) (name "RD6" (effects (font (size 1.016 1.016)))) (number "4" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at -20.3200 19.0500 0) (length 2.54) (name "RD7" (effects (font (size 1.016 1.016)))) (number "5" (effects (font (size 1.016 1.016)))))
+			(pin power_in line (at -20.3200 16.5100 0) (length 2.54) (name "VSS" (effects (font (size 1.016 1.016)))) (number "6" (effects (font (size 1.016 1.016)))))
+			(pin power_in line (at -20.3200 13.9700 0) (length 2.54) (name "VDD" (effects (font (size 1.016 1.016)))) (number "7" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at -20.3200 11.4300 0) (length 2.54) (name "RB0" (effects (font (size 1.016 1.016)))) (number "8" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at -20.3200 8.8900 0) (length 2.54) (name "RB1" (effects (font (size 1.016 1.016)))) (number "9" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at -20.3200 6.3500 0) (length 2.54) (name "RB2" (effects (font (size 1.016 1.016)))) (number "10" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at -20.3200 3.8100 0) (length 2.54) (name "RB3" (effects (font (size 1.016 1.016)))) (number "11" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at -20.3200 1.2700 0) (length 2.54) (name "RF4" (effects (font (size 1.016 1.016)))) (number "12" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at -20.3200 -1.2700 0) (length 2.54) (name "RF5" (effects (font (size 1.016 1.016)))) (number "13" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at -20.3200 -3.8100 0) (length 2.54) (name "RF6" (effects (font (size 1.016 1.016)))) (number "14" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at -20.3200 -6.3500 0) (length 2.54) (name "RF7" (effects (font (size 1.016 1.016)))) (number "15" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at -20.3200 -8.8900 0) (length 2.54) (name "RB4" (effects (font (size 1.016 1.016)))) (number "16" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at -20.3200 -11.4300 0) (length 2.54) (name "RB5" (effects (font (size 1.016 1.016)))) (number "17" (effects (font (size 1.016 1.016)))))
+			(pin input line (at -20.3200 -13.9700 0) (length 2.54) (name "RB6/ICSPCLK" (effects (font (size 1.016 1.016)))) (number "18" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at -20.3200 -16.5100 0) (length 2.54) (name "RB7/ICSPDAT" (effects (font (size 1.016 1.016)))) (number "19" (effects (font (size 1.016 1.016)))))
+			(pin input line (at -20.3200 -19.0500 0) (length 2.54) (name "RE3/MCLR" (effects (font (size 1.016 1.016)))) (number "20" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at -20.3200 -21.5900 0) (length 2.54) (name "RA0" (effects (font (size 1.016 1.016)))) (number "21" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at -20.3200 -24.1300 0) (length 2.54) (name "RA1" (effects (font (size 1.016 1.016)))) (number "22" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at -20.3200 -26.6700 0) (length 2.54) (name "RA2" (effects (font (size 1.016 1.016)))) (number "23" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at -20.3200 -29.2100 0) (length 2.54) (name "RA3" (effects (font (size 1.016 1.016)))) (number "24" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at 20.3200 29.2100 180) (length 2.54) (name "RA4" (effects (font (size 1.016 1.016)))) (number "25" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at 20.3200 26.6700 180) (length 2.54) (name "RA5" (effects (font (size 1.016 1.016)))) (number "26" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at 20.3200 24.1300 180) (length 2.54) (name "RE0" (effects (font (size 1.016 1.016)))) (number "27" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at 20.3200 21.5900 180) (length 2.54) (name "RE1" (effects (font (size 1.016 1.016)))) (number "28" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at 20.3200 19.0500 180) (length 2.54) (name "RE2" (effects (font (size 1.016 1.016)))) (number "29" (effects (font (size 1.016 1.016)))))
+			(pin power_in line (at 20.3200 16.5100 180) (length 2.54) (name "VDD" (effects (font (size 1.016 1.016)))) (number "30" (effects (font (size 1.016 1.016)))))
+			(pin power_in line (at 20.3200 13.9700 180) (length 2.54) (name "VSS" (effects (font (size 1.016 1.016)))) (number "31" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at 20.3200 11.4300 180) (length 2.54) (name "RA7" (effects (font (size 1.016 1.016)))) (number "32" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at 20.3200 8.8900 180) (length 2.54) (name "RA6" (effects (font (size 1.016 1.016)))) (number "33" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at 20.3200 6.3500 180) (length 2.54) (name "RC0" (effects (font (size 1.016 1.016)))) (number "34" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at 20.3200 3.8100 180) (length 2.54) (name "RC1" (effects (font (size 1.016 1.016)))) (number "35" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at 20.3200 1.2700 180) (length 2.54) (name "RF0" (effects (font (size 1.016 1.016)))) (number "36" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at 20.3200 -1.2700 180) (length 2.54) (name "RF1" (effects (font (size 1.016 1.016)))) (number "37" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at 20.3200 -3.8100 180) (length 2.54) (name "RF2" (effects (font (size 1.016 1.016)))) (number "38" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at 20.3200 -6.3500 180) (length 2.54) (name "RF3" (effects (font (size 1.016 1.016)))) (number "39" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at 20.3200 -8.8900 180) (length 2.54) (name "RC2" (effects (font (size 1.016 1.016)))) (number "40" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at 20.3200 -11.4300 180) (length 2.54) (name "RC3/SCL1" (effects (font (size 1.016 1.016)))) (number "41" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at 20.3200 -13.9700 180) (length 2.54) (name "RD0" (effects (font (size 1.016 1.016)))) (number "42" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at 20.3200 -16.5100 180) (length 2.54) (name "RD1" (effects (font (size 1.016 1.016)))) (number "43" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at 20.3200 -19.0500 180) (length 2.54) (name "RD2" (effects (font (size 1.016 1.016)))) (number "44" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at 20.3200 -21.5900 180) (length 2.54) (name "RD3" (effects (font (size 1.016 1.016)))) (number "45" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at 20.3200 -24.1300 180) (length 2.54) (name "RC4/SDA1" (effects (font (size 1.016 1.016)))) (number "46" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at 20.3200 -26.6700 180) (length 2.54) (name "RC5" (effects (font (size 1.016 1.016)))) (number "47" (effects (font (size 1.016 1.016)))))
+			(pin bidirectional line (at 20.3200 -29.2100 180) (length 2.54) (name "RC6" (effects (font (size 1.016 1.016)))) (number "48" (effects (font (size 1.016 1.016)))))
+		)
+	)
+	(symbol "LightMeter:ICSP_01x06" (pin_names (offset 0.508)) (in_bom yes) (on_board yes)
+		(property "Reference" "J" (at 0.0000 10.1600 0) (effects (font (size 1.143 1.143))))
+		(property "Value" "ICSP" (at 0.0000 -10.1600 0) (effects (font (size 1.143 1.143))))
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical" (at 0.0000 0.0000 0) (effects (font (size 1.143 1.143)) (hide yes)))
+		(property "Datasheet" "" (at 0.0000 0.0000 0) (effects (font (size 1.143 1.143)) (hide yes)))
+		(symbol "ICSP_01x06_0_1" (rectangle (start -10.16 8.89) (end 10.16 -8.89) (stroke (width 0.254) (type default)) (fill (type background))))
+		(symbol "ICSP_01x06_1_1"
+			(pin passive line (at -12.7000 6.3500 0) (length 2.54) (name "VPP/MCLR" (effects (font (size 1.016 1.016)))) (number "1" (effects (font (size 1.016 1.016)))))
+			(pin passive line (at -12.7000 3.8100 0) (length 2.54) (name "VDD" (effects (font (size 1.016 1.016)))) (number "2" (effects (font (size 1.016 1.016)))))
+			(pin passive line (at -12.7000 1.2700 0) (length 2.54) (name "VSS" (effects (font (size 1.016 1.016)))) (number "3" (effects (font (size 1.016 1.016)))))
+			(pin passive line (at -12.7000 -1.2700 0) (length 2.54) (name "ICSPDAT" (effects (font (size 1.016 1.016)))) (number "4" (effects (font (size 1.016 1.016)))))
+			(pin passive line (at -12.7000 -3.8100 0) (length 2.54) (name "ICSPCLK" (effects (font (size 1.016 1.016)))) (number "5" (effects (font (size 1.016 1.016)))))
+			(pin passive line (at -12.7000 -6.3500 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "6" (effects (font (size 1.016 1.016)))))
+		)
+	) (symbol "LightMeter:OPT4001DTSR" (pin_names (offset 0.508)) (in_bom yes) (on_board yes)
+      (property "Reference" "U" (at 0 0 0) (effects (font (size 1.016 1.016))))
+      (property "Value" "OPT4001DTSR" (at 0 0 0) (effects (font (size 1.016 1.016))))
+      (property "Footprint" "LightMeter:TI_DTS0008A" (at 0 0 0) (effects (font (size 1.016 1.016)) (hide yes)))
+      (property "Datasheet" "https://www.ti.com/lit/ds/symlink/opt4001.pdf" (at 0 0 0) (effects (font (size 1.016 1.016)) (hide yes)))
+      (symbol "OPT4001DTSR_0_1"
+        (rectangle (start -10.16 7.62) (end 10.16 -7.62)
+          (stroke (width 0.254) (type default)) (fill (type background))))
+      (symbol "OPT4001DTSR_1_1" (pin power_in line (at -13.97 3.81 0) (length 3.81) (name "VDD" (effects (font (size 1.016 1.016)))) (number "1" (effects (font (size 1.016 1.016))))) (pin input line (at -13.97 1.27 0) (length 3.81) (name "ADDR" (effects (font (size 1.016 1.016)))) (number "2" (effects (font (size 1.016 1.016))))) (pin no_connect line (at -13.97 -1.27 0) (length 3.81) (name "NC" (effects (font (size 1.016 1.016)))) (number "3" (effects (font (size 1.016 1.016))))) (pin power_in line (at -13.97 -3.81 0) (length 3.81) (name "GND" (effects (font (size 1.016 1.016)))) (number "4" (effects (font (size 1.016 1.016))))) (pin bidirectional line (at 13.97 3.81 180) (length 3.81) (name "SDA" (effects (font (size 1.016 1.016)))) (number "8" (effects (font (size 1.016 1.016))))) (pin open_collector line (at 13.97 1.27 180) (length 3.81) (name "INT" (effects (font (size 1.016 1.016)))) (number "7" (effects (font (size 1.016 1.016))))) (pin no_connect line (at 13.97 -1.27 180) (length 3.81) (name "NC" (effects (font (size 1.016 1.016)))) (number "6" (effects (font (size 1.016 1.016))))) (pin input line (at 13.97 -3.81 180) (length 3.81) (name "SCL" (effects (font (size 1.016 1.016)))) (number "5" (effects (font (size 1.016 1.016))))))) (symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "LightMeter:PEC11R-4215F-N0024" (pin_names (offset 0.508)) (in_bom yes) (on_board yes)
+      (property "Reference" "SW" (at 0 0 0) (effects (font (size 1.016 1.016))))
+      (property "Value" "PEC11R-4215F-N0024" (at 0 0 0) (effects (font (size 1.016 1.016))))
+      (property "Footprint" "LightMeter:Bourns_PEC11R-4xxxF-Nxxxx" (at 0 0 0) (effects (font (size 1.016 1.016)) (hide yes)))
+      (property "Datasheet" "https://www.bourns.com/docs/product-datasheets/pec11r.pdf" (at 0 0 0) (effects (font (size 1.016 1.016)) (hide yes)))
+      (symbol "PEC11R-4215F-N0024_0_1"
+        (rectangle (start -7.62 7.62) (end 7.62 -7.62)
+          (stroke (width 0.254) (type default)) (fill (type background))))
+      (symbol "PEC11R-4215F-N0024_1_1" (pin passive line (at 11.43 3.81 180) (length 3.81) (name "A" (effects (font (size 1.016 1.016)))) (number "A" (effects (font (size 1.016 1.016))))) (pin passive line (at 11.43 -1.27 180) (length 3.81) (name "B" (effects (font (size 1.016 1.016)))) (number "B" (effects (font (size 1.016 1.016))))) (pin passive line (at -11.43 3.81 0) (length 3.81) (name "COMMON" (effects (font (size 1.016 1.016)))) (number "C" (effects (font (size 1.016 1.016))))) (pin passive line (at -11.43 -1.27 0) (length 3.81) (name "BODY" (effects (font (size 1.016 1.016)))) (number "MP" (effects (font (size 1.016 1.016))))))) (symbol "Switch:SW_Push"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "SW"
+			(at 1.27 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 -1.524 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "switch normally-open pushbutton push-button"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SW_Push_0_1"
+			(circle
+				(center -2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 3.048)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy -2.54 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "Device:Battery_Cell"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 2.54 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Battery_Cell"
+			(at 2.54 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 1.524 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 1.524 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single-cell battery"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "V"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" "DC"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "battery cell"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Battery_Cell_0_1"
+			(rectangle
+				(start -2.286 1.778)
+				(end 2.286 1.524)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -1.524 1.016)
+				(end 1.524 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.778) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 0 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 3.048) (xy 1.778 3.048)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.556) (xy 1.27 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Battery_Cell_1_1"
+			(pin passive line
+				(at 0 5.08 270)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "power:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "Connector:TestPoint"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.762)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "TP"
+			(at 0 6.858 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TestPoint_0_1"
+			(circle
+				(center 0 3.302)
+				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TestPoint_1_1"
+			(pin passive line
+				(at 0 0 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "LightMeter:TA07-11SURKWA" (pin_names (offset 0.508)) (in_bom yes) (on_board yes)
+      (property "Reference" "DS" (at 0 0 0) (effects (font (size 1.016 1.016))))
+      (property "Value" "TA07-11SURKWA" (at 0 0 0) (effects (font (size 1.016 1.016))))
+      (property "Footprint" "LightMeter:Kingbright_TA07-11SURKWA" (at 0 0 0) (effects (font (size 1.016 1.016)) (hide yes)))
+      (property "Datasheet" "https://www.kingbrightusa.com/images/catalog/spec/TA07-11SURKWA.pdf" (at 0 0 0) (effects (font (size 1.016 1.016)) (hide yes)))
+      (symbol "TA07-11SURKWA_0_1"
+        (rectangle (start -11.43 10.16) (end 11.43 -10.16)
+          (stroke (width 0.254) (type default)) (fill (type background))))
+      (symbol "TA07-11SURKWA_1_1" (pin passive line (at -15.24 7.62 0) (length 3.81) (name "AN1" (effects (font (size 1.016 1.016)))) (number "1" (effects (font (size 1.016 1.016))))) (pin passive line (at -15.24 5.08 0) (length 3.81) (name "AN2" (effects (font (size 1.016 1.016)))) (number "3" (effects (font (size 1.016 1.016))))) (pin passive line (at -15.24 2.54 0) (length 3.81) (name "AN3" (effects (font (size 1.016 1.016)))) (number "10" (effects (font (size 1.016 1.016))))) (pin passive line (at -15.24 0 0) (length 3.81) (name "AN4" (effects (font (size 1.016 1.016)))) (number "7" (effects (font (size 1.016 1.016))))) (pin passive line (at -15.24 -2.54 0) (length 3.81) (name "AN5" (effects (font (size 1.016 1.016)))) (number "8" (effects (font (size 1.016 1.016))))) (pin passive line (at 15.24 7.62 180) (length 3.81) (name "K1" (effects (font (size 1.016 1.016)))) (number "12" (effects (font (size 1.016 1.016))))) (pin passive line (at 15.24 5.08 180) (length 3.81) (name "K2" (effects (font (size 1.016 1.016)))) (number "11" (effects (font (size 1.016 1.016))))) (pin passive line (at 15.24 2.54 180) (length 3.81) (name "K3" (effects (font (size 1.016 1.016)))) (number "2" (effects (font (size 1.016 1.016))))) (pin passive line (at 15.24 0 180) (length 3.81) (name "K4" (effects (font (size 1.016 1.016)))) (number "9" (effects (font (size 1.016 1.016))))) (pin passive line (at 15.24 -2.54 180) (length 3.81) (name "K5" (effects (font (size 1.016 1.016)))) (number "4" (effects (font (size 1.016 1.016))))) (pin passive line (at 15.24 -5.08 180) (length 3.81) (name "K6" (effects (font (size 1.016 1.016)))) (number "5" (effects (font (size 1.016 1.016))))) (pin passive line (at 15.24 -7.62 180) (length 3.81) (name "K7" (effects (font (size 1.016 1.016)))) (number "6" (effects (font (size 1.016 1.016))))))) (symbol "Transistor_FET:Q_NMOS_GSD"
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "Q"
+			(at 5.08 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Q_NMOS_GSD"
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "N-MOSFET transistor, gate/source/drain"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "transistor NMOS N-MOS N-MOSFET"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Q_NMOS_GSD_0_1"
+			(polyline
+				(pts
+					(xy 0.254 1.905) (xy 0.254 -1.905)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.254 0) (xy -2.54 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 2.286) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 0.508) (xy 0.762 -0.508)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 -1.27) (xy 0.762 -2.286)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 1.651 0)
+				(radius 2.794)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 2.54) (xy 2.54 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.54 1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 2.54 -1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.921 0.381) (xy 3.683 0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Q_NMOS_GSD_1_1"
+			(pin input line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "G"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "D"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	))
+  (text "MCU AND PIN ASSIGNMENTS" (at 25.4 21.59 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left)) (uuid "40c44b8f-04c3-435c-af4b-dc1158268bbd"))
+  (text "OPT4001  /  REFLECTED LIGHT" (at 129.54 21.59 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left)) (uuid "1f7ae3cf-7ed6-4eb0-b639-dfaaa01023a7"))
+  (text "BATTERY AND SERVICE PADS" (at 256.54 21.59 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left)) (uuid "8276d809-2035-4ea4-8ab0-f37296c848e6"))
+  (polyline (pts (xy 25.4 25.4) (xy 394.97 25.4)) (stroke (width 0.254) (type default)) (fill (type none)) (uuid "56e8fb6c-0600-4f4a-994c-f3b2502052b0"))
+  (symbol (lib_id "LightMeter:PIC18F57Q43") (at 67.3100 73.6600 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "9c009033-744b-4ecc-a505-7a9dfc05adbd") (property "Reference" "U1" (at 67.3100 38.1000 0) (effects (font (size 1.143 1.143)))) (property "Value" "PIC18F57Q43-I/PT" (at 67.3100 40.6400 0) (effects (font (size 1.143 1.143)))) (property "Footprint" "Package_QFP:TQFP-48_7x7mm_P0.5mm" (at 67.3100 73.6600 0) (effects (font (size 1.143 1.143)) (hide yes))) (property "Datasheet" "https://www.microchip.com/en-us/product/PIC18F57Q43" (at 67.3100 73.6600 0) (effects (font (size 1.143 1.143)) (hide yes))) (pin "1" (uuid "390dcbc3-d713-44a4-bc8b-a384e64691da")) (pin "2" (uuid "a7e9d72b-7173-4301-97b2-1de6992278c2")) (pin "3" (uuid "04ce435f-d83d-4431-966a-6abce0116a3e")) (pin "4" (uuid "2305de06-c8f7-4818-a968-7291943d20de")) (pin "5" (uuid "8ac08d86-186f-4b65-8589-c295bb0344fc")) (pin "6" (uuid "5e745eab-c495-4992-9578-bf94c118efa3")) (pin "7" (uuid "29326d17-6bc7-4b0b-881d-e223a2bf2929")) (pin "8" (uuid "0b413c91-db4a-43e9-ae9f-3c2b00165d1c")) (pin "9" (uuid "c55fbe81-385c-46dd-92ed-49395efd1643")) (pin "10" (uuid "fe16f7ba-65b3-4179-a7e4-dfe9b37b3dc0")) (pin "11" (uuid "7576c318-dbe9-4cf2-b4d4-112601575e66")) (pin "12" (uuid "dcf96bda-959f-42c5-8edb-03b5d7a49567")) (pin "13" (uuid "60f6ec46-93ed-481e-a6c3-890042ba20d4")) (pin "14" (uuid "3d104cc4-e009-4b66-a3f9-db4eb8d59be2")) (pin "15" (uuid "93f8f6be-0681-48d5-86bf-420124deefb4")) (pin "16" (uuid "691e33c3-889a-4b9a-b4bd-b75a47928354")) (pin "17" (uuid "96af1044-2bcb-4eed-9bfa-cfa85fd97a28")) (pin "18" (uuid "70882a19-587e-4414-9d53-ec65bc30b653")) (pin "19" (uuid "35b551ae-0edc-4f76-9705-59e66b3d0fb3")) (pin "20" (uuid "8ac8d940-1966-4556-931f-b95763ce33a9")) (pin "21" (uuid "275434de-f955-4971-9c04-39ea2eb834c3")) (pin "22" (uuid "75f75c22-7db6-400d-9d12-9b90a226fbdf")) (pin "23" (uuid "e67bff26-c7e9-461f-a8a9-904796d2d32d")) (pin "24" (uuid "a7de5a1c-c32f-4db5-a17e-11ccb4a6a3db")) (pin "25" (uuid "dd7fe06d-c446-4da6-ac76-778153757eed")) (pin "26" (uuid "14836166-1544-40ff-a23a-26dacd8d200d")) (pin "27" (uuid "b3e05d18-4554-4eff-a3cd-b4cf8a207594")) (pin "28" (uuid "a95081e7-a1ac-4343-b273-611e0d097ea3")) (pin "29" (uuid "3bab3b6e-d0b0-48b6-a650-8b309ba0f82e")) (pin "30" (uuid "7f6f1edb-08ec-44a5-926e-5b8d71d5cf0a")) (pin "31" (uuid "f0f569cf-c559-4063-ac53-b5ee4d42b607")) (pin "32" (uuid "0ead5202-c308-46c2-b60d-195229aca29b")) (pin "33" (uuid "f2d64093-06eb-4fea-be30-3f55a66ff77c")) (pin "34" (uuid "3f9c009c-5a86-4c3a-b006-508b3997ae40")) (pin "35" (uuid "6306b93c-d993-4298-bd37-d0e641b05432")) (pin "36" (uuid "f99f3e8e-6258-4f1f-ad23-29fed04d1acf")) (pin "37" (uuid "41f1f0bf-4ed3-45ef-974b-1db5cb459473")) (pin "38" (uuid "b7c07168-5582-48a9-8007-1b8e5a7f7bf7")) (pin "39" (uuid "1b33f284-5905-40da-adcd-b57409ec5295")) (pin "40" (uuid "fadcc659-de04-4822-8fa6-16a8ba114e71")) (pin "41" (uuid "cef61516-15bb-462c-96c3-561cb0c4b5de")) (pin "42" (uuid "6c4e2cda-b95b-4187-a9bd-653cda2a9195")) (pin "43" (uuid "fe962abf-a683-4a34-a058-a273df784763")) (pin "44" (uuid "039fd50d-076d-4b8e-a6e5-92e2f257f73b")) (pin "45" (uuid "c0a884e7-d063-4e12-bacd-a6eddde85cda")) (pin "46" (uuid "781b994b-e54e-4d3d-b326-9abff1f67e15")) (pin "47" (uuid "493b5c99-841f-418a-8b4a-553b42398002")) (pin "48" (uuid "b502d17d-1584-4f5a-a32d-0d9fb8816d46")) (instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "U1") (unit 1)))))
+  (wire (pts (xy 46.9900 44.4500) (xy 34.2900 44.4500)) (stroke (width 0) (type default)) (uuid "285cde66-a74b-4c70-9c1f-326c3138f547"))
+  (label "ROW_EN1" (at 34.2900 44.4500 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "6a60f01f-91d8-4bae-9b3a-7524819f193f"))
+  (wire (pts (xy 46.9900 46.9900) (xy 34.2900 46.9900)) (stroke (width 0) (type default)) (uuid "9172e47a-8f22-4fde-afb6-0eb17dbd1f5d"))
+  (label "COL10" (at 34.2900 46.9900 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "9bdacbbb-91e9-4d83-bcc0-8690aa496f6b"))
+  (wire (pts (xy 46.9900 49.5300) (xy 34.2900 49.5300)) (stroke (width 0) (type default)) (uuid "2ab27cfd-94da-4e25-a6ca-241df36854a6"))
+  (label "COL03" (at 34.2900 49.5300 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "684930b0-733d-4740-ad7b-2ab9df3d0758"))
+  (wire (pts (xy 46.9900 52.0700) (xy 34.2900 52.0700)) (stroke (width 0) (type default)) (uuid "91841308-697b-40a6-9df2-3c5c3229d005"))
+  (label "COL01" (at 34.2900 52.0700 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "d90c418c-d0c0-4d13-b9c0-e291424a6745"))
+  (wire (pts (xy 46.9900 54.6100) (xy 34.2900 54.6100)) (stroke (width 0) (type default)) (uuid "3e01104e-7441-44b8-94f5-8445a14b2da5"))
+  (label "COL02" (at 34.2900 54.6100 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "d05ab6f4-0034-485f-b533-35b5595398c0"))
+  (wire (pts (xy 46.9900 57.1500) (xy 34.2900 57.1500)) (stroke (width 0) (type default)) (uuid "721d9fa6-3733-437d-bcf7-831e105639a5"))
+  (label "GND" (at 34.2900 57.1500 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "24850f10-fe1f-4e45-b8dc-89c944ff55ca"))
+  (wire (pts (xy 46.9900 59.6900) (xy 34.2900 59.6900)) (stroke (width 0) (type default)) (uuid "dfc679f5-2aaf-48f5-a81b-01026c3f6f5b"))
+  (label "VBAT" (at 34.2900 59.6900 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "db03a6fc-3aef-4d99-9e96-6ce137299d64"))
+  (wire (pts (xy 46.9900 62.2300) (xy 34.2900 62.2300)) (stroke (width 0) (type default)) (uuid "dceccaf9-64b8-419b-b39c-58f2aa13a057"))
+  (label "COL05" (at 34.2900 62.2300 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "85086550-d18c-4ce5-915e-01634136a505"))
+  (wire (pts (xy 46.9900 64.7700) (xy 34.2900 64.7700)) (stroke (width 0) (type default)) (uuid "e43cc24b-e2fd-461f-a8e3-4a0099a70fb7"))
+  (label "COL06" (at 34.2900 64.7700 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "f00f5e3b-d2eb-4a44-8a9f-e87f527c155a"))
+  (wire (pts (xy 46.9900 67.3100) (xy 34.2900 67.3100)) (stroke (width 0) (type default)) (uuid "1114d548-6fcc-4fda-8436-5d0860c4a4fd"))
+  (label "COL04" (at 34.2900 67.3100 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "4a44e5ed-9889-4edf-b5ae-13a33afea471"))
+  (no_connect (at 46.9900 69.8500) (uuid "1afac8fc-a8f3-4939-9a16-418bff4da499"))
+  (wire (pts (xy 46.9900 72.3900) (xy 34.2900 72.3900)) (stroke (width 0) (type default)) (uuid "7b90a75d-4607-4a5c-82ec-5fc57aa27ea2"))
+  (label "COL09" (at 34.2900 72.3900 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "23090a7a-1328-4817-8ab0-804d969cfa31"))
+  (no_connect (at 46.9900 74.9300) (uuid "f83b6336-c97c-4392-9243-f34dd9c11ed5"))
+  (wire (pts (xy 46.9900 77.4700) (xy 34.2900 77.4700)) (stroke (width 0) (type default)) (uuid "b3e847bb-5ada-478b-89c0-81d38bb3b162"))
+  (label "COL13" (at 34.2900 77.4700 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "d417f30e-3b4a-437b-a065-eec677ebb268"))
+  (wire (pts (xy 46.9900 80.0100) (xy 34.2900 80.0100)) (stroke (width 0) (type default)) (uuid "815047f7-1187-4824-9e9a-05c2c08c6612"))
+  (label "COL14" (at 34.2900 80.0100 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "dde1c6df-8722-434e-8ff1-551c610b9c13"))
+  (wire (pts (xy 46.9900 82.5500) (xy 34.2900 82.5500)) (stroke (width 0) (type default)) (uuid "209ae0f2-0a36-41b6-9087-50dd56cf3fff"))
+  (label "COL11" (at 34.2900 82.5500 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "255134c1-9926-44e2-8bc6-9e42bbc5e740"))
+  (wire (pts (xy 46.9900 85.0900) (xy 34.2900 85.0900)) (stroke (width 0) (type default)) (uuid "a71d38b7-0ed2-483e-9063-fa58f9edadb0"))
+  (label "COL12" (at 34.2900 85.0900 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "f4c6a345-2f96-4c81-805a-4150b5dc1d14"))
+  (wire (pts (xy 46.9900 87.6300) (xy 34.2900 87.6300)) (stroke (width 0) (type default)) (uuid "9fed4727-f2b2-41c3-878d-5500bdf51c43"))
+  (label "ICSPCLK" (at 34.2900 87.6300 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "97b66396-2e51-412f-9115-638ef873005b"))
+  (wire (pts (xy 46.9900 90.1700) (xy 34.2900 90.1700)) (stroke (width 0) (type default)) (uuid "3a0fc9ac-ca23-4519-a62e-2f360af4146f"))
+  (label "ICSPDAT" (at 34.2900 90.1700 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "eb795e15-c98b-49e4-bfe3-f152b61acf84"))
+  (wire (pts (xy 46.9900 92.7100) (xy 34.2900 92.7100)) (stroke (width 0) (type default)) (uuid "36e92f01-e9ed-4851-9785-ea66c6dcb82e"))
+  (label "MCLR_VPP" (at 34.2900 92.7100 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "46193021-f833-4f16-bfa6-8a4c2dff12fa"))
+  (wire (pts (xy 46.9900 95.2500) (xy 34.2900 95.2500)) (stroke (width 0) (type default)) (uuid "3fb7fb7b-6a57-4f05-b44b-d0798d7c39a8"))
+  (label "ROW_EN2" (at 34.2900 95.2500 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "624074d5-6760-4ffd-9e08-436d3eff05a5"))
+  (wire (pts (xy 46.9900 97.7900) (xy 34.2900 97.7900)) (stroke (width 0) (type default)) (uuid "4cf2c8ef-561b-4730-8b1d-ad197aabb410"))
+  (label "ROW_EN3" (at 34.2900 97.7900 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "b5732e8f-1069-4847-a4fa-dedc9d495a03"))
+  (wire (pts (xy 46.9900 100.3300) (xy 34.2900 100.3300)) (stroke (width 0) (type default)) (uuid "48c043da-f868-423f-9041-0ee5f917b3f0"))
+  (label "ROW_EN4" (at 34.2900 100.3300 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "a9fe266b-5f1e-4b42-b64e-bfc64a218641"))
+  (wire (pts (xy 46.9900 102.8700) (xy 34.2900 102.8700)) (stroke (width 0) (type default)) (uuid "adb56180-e520-48cd-b46b-679fecf64179"))
+  (label "ROW_EN5" (at 34.2900 102.8700 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "d1dd9a19-5184-42bf-8b07-6fb561ee76de"))
+  (wire (pts (xy 87.6300 44.4500) (xy 91.4400 44.4500)) (stroke (width 0) (type default)) (uuid "28f53628-5414-4b08-8942-cab4c0eb0b16"))
+  (label "ROW_EN6" (at 91.4400 44.4500 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "3b79d990-eb1c-4cf0-84a0-22ee5949e87c"))
+  (wire (pts (xy 87.6300 46.9900) (xy 91.4400 46.9900)) (stroke (width 0) (type default)) (uuid "49979e91-c30f-45ef-a38f-75efcce56b00"))
+  (label "ROW_EN7" (at 91.4400 46.9900 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "bcaa5639-21e1-4533-83db-0d4a19ade1f9"))
+  (wire (pts (xy 87.6300 49.5300) (xy 91.4400 49.5300)) (stroke (width 0) (type default)) (uuid "30902ddc-da8e-4474-ac9a-22467de8a40e"))
+  (label "COL08" (at 91.4400 49.5300 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "fb5e88c7-1471-431d-b830-09bdedaf67f4"))
+  (wire (pts (xy 87.6300 52.0700) (xy 91.4400 52.0700)) (stroke (width 0) (type default)) (uuid "90e48295-78e4-4ef1-b715-86f333daf63e"))
+  (label "COL15" (at 91.4400 52.0700 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "b8cac3e5-b355-44da-8fea-617cff7e50ba"))
+  (no_connect (at 87.6300 54.6100) (uuid "b05baae0-2064-46d8-87cc-fc535f2c37e1"))
+  (wire (pts (xy 87.6300 57.1500) (xy 91.4400 57.1500)) (stroke (width 0) (type default)) (uuid "e5577cfe-0deb-431e-944c-66fa0a30bf4a"))
+  (label "VBAT" (at 91.4400 57.1500 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "5d2816fe-2f3b-4f05-b986-c8acbae9767e"))
+  (wire (pts (xy 87.6300 59.6900) (xy 91.4400 59.6900)) (stroke (width 0) (type default)) (uuid "8a382647-c6f6-49b8-a9a0-30bcc6d40eef"))
+  (label "GND" (at 91.4400 59.6900 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "260c6769-ad78-40c9-a073-e15b83e3ac10"))
+  (wire (pts (xy 87.6300 62.2300) (xy 91.4400 62.2300)) (stroke (width 0) (type default)) (uuid "00de6bcd-0227-4c42-9da7-5e3bb946f7ea"))
+  (label "ISO_A" (at 91.4400 62.2300 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "6faf3ede-ab69-4e32-ba31-6c91182324d2"))
+  (wire (pts (xy 87.6300 64.7700) (xy 91.4400 64.7700)) (stroke (width 0) (type default)) (uuid "a6c7e0a9-f5f7-4fc6-b3b9-68aa61301727"))
+  (label "ISO_B" (at 91.4400 64.7700 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "335426dd-d5f3-40a0-85cf-d2cf4c387f97"))
+  (wire (pts (xy 87.6300 67.3100) (xy 91.4400 67.3100)) (stroke (width 0) (type default)) (uuid "a050146a-41a5-4a24-b01f-1874da5ed91e"))
+  (label "AP_A" (at 91.4400 67.3100 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "4668bda3-c320-4c64-aa27-7a6906ba619c"))
+  (wire (pts (xy 87.6300 69.8500) (xy 91.4400 69.8500)) (stroke (width 0) (type default)) (uuid "b3a0e0af-95b8-4cd3-a0f7-0f92c1611a99"))
+  (label "AP_B" (at 91.4400 69.8500 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "5800b7c0-7b9f-447b-9161-b5de2d7e743e"))
+  (wire (pts (xy 87.6300 72.3900) (xy 91.4400 72.3900)) (stroke (width 0) (type default)) (uuid "95a70065-1a88-470c-8f87-c91ebacc1d7c"))
+  (label "COL07" (at 91.4400 72.3900 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "feac29ca-9264-42ee-afbc-e260a537c391"))
+  (no_connect (at 87.6300 74.9300) (uuid "77c144cc-8886-4b07-ad24-eb96008a54a8"))
+  (no_connect (at 87.6300 77.4700) (uuid "9e9e839e-1b47-4a17-9db3-35d712571e31"))
+  (no_connect (at 87.6300 80.0100) (uuid "b124ae0e-d926-402d-b287-01910b281a79"))
+  (wire (pts (xy 87.6300 82.5500) (xy 91.4400 82.5500)) (stroke (width 0) (type default)) (uuid "d4927f7a-73a8-4ee9-8f9d-e9dbac1d4b77"))
+  (label "PWR_KEY_N" (at 91.4400 82.5500 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "66921272-b03e-45f7-8c2f-2de98838691b"))
+  (wire (pts (xy 87.6300 85.0900) (xy 91.4400 85.0900)) (stroke (width 0) (type default)) (uuid "c032c452-47d9-422b-a390-b2abbbddc80b"))
+  (label "I2C_SCL" (at 91.4400 85.0900 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "0f981fb6-132b-4981-9077-3691d2a55de7"))
+  (no_connect (at 87.6300 87.6300) (uuid "41199dee-6482-478e-a8e0-344804fcccf2"))
+  (no_connect (at 87.6300 90.1700) (uuid "8502b5ff-316c-4f94-ad76-fda885be13ba"))
+  (no_connect (at 87.6300 92.7100) (uuid "d890f5c7-6514-4517-8587-cf1e3ad6a091"))
+  (no_connect (at 87.6300 95.2500) (uuid "c6f31498-37c2-4913-ae54-9885ccf9fe6f"))
+  (wire (pts (xy 87.6300 97.7900) (xy 91.4400 97.7900)) (stroke (width 0) (type default)) (uuid "d05ee9ae-1726-4607-b555-39aa376a92f8"))
+  (label "I2C_SDA" (at 91.4400 97.7900 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "9b74eac9-b051-4b53-8c22-c4fdcdccc9fa"))
+  (no_connect (at 87.6300 100.3300) (uuid "3467308c-b6a6-4d90-a378-947ac48398d2"))
+  (wire (pts (xy 87.6300 102.8700) (xy 91.4400 102.8700)) (stroke (width 0) (type default)) (uuid "bd6017c4-4c50-42d4-971b-55bfa00c54ff"))
+  (label "ALS_INT" (at 91.4400 102.8700 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "01bcac3d-f81c-467d-93d8-043dc86ff9ca"))
+  (symbol (lib_id "LightMeter:OPT4001DTSR") (at 160.02 50.8 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "dd126bf2-2751-4b43-99b7-35303815077e") (property "Reference" "U2" (at 153.67 40.259 0) (effects (font (size 1.143 1.143))))(property "Value" "OPT4001DTSR" (at 166.37 40.259 0) (effects (font (size 1.143 1.143))))(property "Footprint" "LightMeter:TI_DTS0008A" (at 160.02 50.8 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opt4001.pdf" (at 160.02 50.8 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "59b72247-4fea-4a1d-81ba-2e89e81d1769"))(pin "2" (uuid "428012e3-b534-4d49-89e8-96779ac8ed07"))(pin "3" (uuid "d1702607-585b-43bb-834b-5a9896e3f820"))(pin "4" (uuid "d7a178ff-25c1-4e71-9900-404e5d45d10d"))(pin "8" (uuid "c396c4e6-fbd7-496b-8b45-14ca359421bd"))(pin "7" (uuid "1d0b5695-da83-45c8-9dc4-7ac3f4cd5b7f"))(pin "6" (uuid "1cbdfe7a-dde9-4ccf-a416-957c4f0edc3d"))(pin "5" (uuid "4e3deda2-913a-4363-8347-e0e8a17b9c20"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "U2") (unit 1)))))
+  (wire (pts (xy 146.05 46.99) (xy 135.89 46.99)) (stroke (width 0) (type default)) (uuid "0a3c3f9f-df5b-4bcb-8738-9c72e62267ad"))
+  (label "VBAT" (at 135.89 46.99 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "d933faa8-31bb-457c-a73b-25af11ae103f"))
+  (wire (pts (xy 146.05 49.53) (xy 135.89 49.53)) (stroke (width 0) (type default)) (uuid "fe605bfc-de7c-4655-850d-11abdf8ea3cd"))
+  (label "GND" (at 135.89 49.53 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "1f7962f4-8260-44b4-958f-740773a0802d"))
+  (no_connect (at 146.05 52.07) (uuid "63ef6737-6adb-42eb-b92e-546a4a25386c"))
+  (wire (pts (xy 146.05 54.61) (xy 135.89 54.61)) (stroke (width 0) (type default)) (uuid "25bdf112-29c7-4908-9d7d-f0ec04522e8e"))
+  (label "GND" (at 135.89 54.61 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "c6321f85-f4f2-4dfc-ba94-991ce95b5b41"))
+  (wire (pts (xy 173.99 54.61) (xy 177.8 54.61)) (stroke (width 0) (type default)) (uuid "58809044-d8cc-4760-97f6-29cac74b8bb0"))
+  (label "I2C_SCL" (at 177.8 54.61 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "a35287c4-6d44-4271-9e82-dade60fe88ab"))
+  (no_connect (at 173.99 52.07) (uuid "aeb61778-fc0c-40ee-8d8f-f6870aae17f2"))
+  (wire (pts (xy 173.99 49.53) (xy 177.8 49.53)) (stroke (width 0) (type default)) (uuid "e017205a-8dd0-48c0-bf7c-10b9ded013c8"))
+  (label "ALS_INT" (at 177.8 49.53 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "6472b500-7a2b-4880-93c0-e7096f67477f"))
+  (wire (pts (xy 173.99 46.99) (xy 177.8 46.99)) (stroke (width 0) (type default)) (uuid "31b2347e-3c86-4f20-8806-16aef1eacb51"))
+  (label "I2C_SDA" (at 177.8 46.99 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "699c2e59-5616-4efc-a457-b5845428819e"))
+  (symbol (lib_id "Device:R") (at 207.01 44.45 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "d07671a7-5f11-4ae4-a53b-4e7ed7ad5f3b") (property "Reference" "R23" (at 203.835 41.783 90) (effects (font (size 1.143 1.143))))(property "Value" "10k" (at 210.439 41.783 90) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 207.01 44.45 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 207.01 44.45 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "ad8c3304-517b-4080-a136-99276352cfff"))(pin "2" (uuid "75d60c21-6d81-4fea-924d-aabbe76ccabd"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R23") (unit 1)))))
+  (wire (pts (xy 203.2 44.45) (xy 193.04 44.45)) (stroke (width 0) (type default)) (uuid "88db91d5-6782-4e93-b009-d9718464d718"))
+  (label "VBAT" (at 193.04 44.45 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "987e0b4c-2886-4f1c-b794-99b6bef04ff4"))
+  (wire (pts (xy 210.82 44.45) (xy 214.63 44.45)) (stroke (width 0) (type default)) (uuid "d6095c90-85fe-44c9-9fa1-532c1affa773"))
+  (label "I2C_SDA" (at 214.63 44.45 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "a47ec327-2b14-42ab-8431-e8912868fdb6"))
+  (symbol (lib_id "Device:R") (at 207.01 50.8 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "de401287-b3d3-4975-9ef1-c706b0e30716") (property "Reference" "R24" (at 203.835 48.133 90) (effects (font (size 1.143 1.143))))(property "Value" "10k" (at 210.439 48.133 90) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 207.01 50.8 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 207.01 50.8 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "8dccad91-1948-4a00-bb9f-22c0769bc911"))(pin "2" (uuid "c4424952-2282-4da7-b55f-04eee1f96ed0"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R24") (unit 1)))))
+  (wire (pts (xy 203.2 50.8) (xy 193.04 50.8)) (stroke (width 0) (type default)) (uuid "d65e2c69-cbf8-4883-8fa5-63eb2723ad41"))
+  (label "VBAT" (at 193.04 50.8 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "2423f9c9-7fdb-4cf8-a542-12adca93325f"))
+  (wire (pts (xy 210.82 50.8) (xy 214.63 50.8)) (stroke (width 0) (type default)) (uuid "a4dfb926-1c9c-4e75-bf6f-32dcc85dcc2d"))
+  (label "I2C_SCL" (at 214.63 50.8 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "b17a7b88-e9a2-4ccf-91a2-36b578548057"))
+  (symbol (lib_id "Device:R") (at 207.01 57.15 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "92720cf7-cebe-4f15-9e32-8c8fea5f6564") (property "Reference" "R25" (at 203.835 54.483 90) (effects (font (size 1.143 1.143))))(property "Value" "10k" (at 210.439 54.483 90) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 207.01 57.15 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 207.01 57.15 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "089b3b15-d2bf-4ed6-833d-77cd0a21c358"))(pin "2" (uuid "8b8d343c-ad1f-4acf-88bc-9c75a22bc179"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R25") (unit 1)))))
+  (wire (pts (xy 203.2 57.15) (xy 193.04 57.15)) (stroke (width 0) (type default)) (uuid "650ceaa3-8b2e-46da-a0d7-27e3f5e895ec"))
+  (label "VBAT" (at 193.04 57.15 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "34111014-dc43-4646-a223-0f3ada5ff05c"))
+  (wire (pts (xy 210.82 57.15) (xy 214.63 57.15)) (stroke (width 0) (type default)) (uuid "e462f9e5-b8f9-4712-8d80-9d4315307f0f"))
+  (label "ALS_INT" (at 214.63 57.15 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "0dab16dc-07c9-482b-9048-998c1111f679"))
+  (symbol (lib_id "Device:C") (at 237.49 49.53 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "2acc7529-fedc-4ad5-88f8-2771701a9c35") (property "Reference" "C4" (at 241.427 47.498 0) (effects (font (size 1.143 1.143))))(property "Value" "100n" (at 243.078 51.308 0) (effects (font (size 1.143 1.143))))(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 237.49 49.53 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 237.49 49.53 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "3c7be225-7683-48d9-97f5-87eac756d123"))(pin "2" (uuid "653acbfc-f8cb-4094-b9ca-ee2af618e2f0"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "C4") (unit 1)))))
+  (wire (pts (xy 237.49 45.72) (xy 237.49 41.91)) (stroke (width 0) (type default)) (uuid "223191ec-91d2-48e2-a32f-99b55324967b"))
+  (label "VBAT" (at 237.49 41.91 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "0580b19d-50b4-47c5-9f50-8d2e5c9acdb8"))
+  (wire (pts (xy 237.49 53.34) (xy 237.49 57.15)) (stroke (width 0) (type default)) (uuid "2288d8aa-5beb-4d89-9cfd-716ce0dbfbad"))
+  (label "GND" (at 237.49 57.15 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "1b58c265-f3d5-47ba-b50d-81d8bb91245e"))
+  (text "U2.1" (at 234.315 58.42 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "d24ab953-afb8-4d68-8f46-2caa6bce6744"))
+  (text "ADDR=GND: 7-bit address 0x44. PA6 senses active-low conversion ready." (at 129.54 67.31 0) (effects (font (size 1.04 1.04)) (justify left)) (uuid "d095af31-2ce8-473a-b276-e2846751bee1"))
+  (text "APERTURE, ISO AND POWER BUTTON" (at 129.54 77.47 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left)) (uuid "09a3a95d-ec9f-471f-b835-1f7f884bc63a"))
+  (polyline (pts (xy 129.54 81.28) (xy 246.38 81.28)) (stroke (width 0.254) (type default)) (fill (type none)) (uuid "233265cb-7b65-47cb-966f-e854a5b1d583"))
+  (symbol (lib_id "LightMeter:PEC11R-4215F-N0024") (at 156.21 100.33 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "ff13662a-8d9d-4a38-8a70-ef350bef337f") (property "Reference" "SW1" (at 156.21 88.265 0) (effects (font (size 1.143 1.143))))(property "Value" "PEC11R-4215F-N0024" (at 156.21 90.17 0) (effects (font (size 1.143 1.143))))(property "Footprint" "LightMeter:Bourns_PEC11R-4xxxF-Nxxxx" (at 156.21 100.33 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/pec11r.pdf" (at 156.21 100.33 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "A" (uuid "066e7a9f-60ea-43df-8101-4ac8b81a13f8"))(pin "B" (uuid "cf83fb7c-3be9-414d-baf7-a3e0fb3eef73"))(pin "C" (uuid "f4abaf4b-5cb0-4ab7-a9b0-bf5083ce7c76"))(pin "MP" (uuid "bc15160b-50f1-4adf-a399-c2137365dd45"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "SW1") (unit 1)))))
+  (wire (pts (xy 167.64 96.52) (xy 170.18 96.52)) (stroke (width 0) (type default)) (uuid "24702351-0ac7-4ecb-818e-70f04aa1cddf"))
+  (label "AP_A" (at 170.18 96.52 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "208f59bf-4534-4e76-8d02-9dd6c725c66f"))
+  (wire (pts (xy 167.64 101.6) (xy 170.18 101.6)) (stroke (width 0) (type default)) (uuid "1f2fc807-4b26-4080-8138-3451a293895b"))
+  (label "AP_B" (at 170.18 101.6 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "53d2a6cf-effd-4076-bd27-1cfde8e179de"))
+  (wire (pts (xy 144.78 96.52) (xy 137.16 96.52)) (stroke (width 0) (type default)) (uuid "322739c9-a791-4149-bbe5-83af4d41425f"))
+  (label "GND" (at 137.16 96.52 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "d560f82f-3203-4e22-a4bb-01c65a8c3aef"))
+  (wire (pts (xy 144.78 101.6) (xy 137.16 101.6)) (stroke (width 0) (type default)) (uuid "2d617399-2502-4906-baf8-369fdb275703"))
+  (label "GND" (at 137.16 101.6 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "24201fef-77f9-4ea3-b7fd-a10c5d38cb3d"))
+  (symbol (lib_id "LightMeter:PEC11R-4215F-N0024") (at 195.58 100.33 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "1dd0b445-368b-4c6a-9e5c-574883de0834") (property "Reference" "SW2" (at 195.58 88.265 0) (effects (font (size 1.143 1.143))))(property "Value" "PEC11R-4215F-N0024" (at 195.58 90.17 0) (effects (font (size 1.143 1.143))))(property "Footprint" "LightMeter:Bourns_PEC11R-4xxxF-Nxxxx" (at 195.58 100.33 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/pec11r.pdf" (at 195.58 100.33 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "A" (uuid "e4476eac-97cb-4e92-9ecd-e7372a843e5a"))(pin "B" (uuid "85ce16b4-3f35-418b-aa86-fd672897e933"))(pin "C" (uuid "aef1313c-26fd-400e-99f0-b40baae16cba"))(pin "MP" (uuid "f58454a5-89c9-4508-b6da-99bca4f33480"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "SW2") (unit 1)))))
+  (wire (pts (xy 207.01 96.52) (xy 209.55 96.52)) (stroke (width 0) (type default)) (uuid "7978c91c-69eb-4472-90ee-fef3b7e3cfc0"))
+  (label "ISO_A" (at 209.55 96.52 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "95322584-e751-4c52-869f-d4bf41182d7f"))
+  (wire (pts (xy 207.01 101.6) (xy 209.55 101.6)) (stroke (width 0) (type default)) (uuid "3e823554-9846-4db5-b97e-0703192cf7e7"))
+  (label "ISO_B" (at 209.55 101.6 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "69763ae4-0329-420f-af9a-52bb4af7236e"))
+  (wire (pts (xy 184.15 96.52) (xy 176.53 96.52)) (stroke (width 0) (type default)) (uuid "f6f8ee7b-10ea-48c0-af66-ce6632bf60c7"))
+  (label "GND" (at 176.53 96.52 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "f8798a93-b125-43d8-add2-33c185e764f6"))
+  (wire (pts (xy 184.15 101.6) (xy 176.53 101.6)) (stroke (width 0) (type default)) (uuid "c8b56d47-94fc-4f8d-85ab-48ac4cf79769"))
+  (label "GND" (at 176.53 101.6 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "6f726d3c-49f6-4dee-bc76-c3c8d521ddbb"))
+  (symbol (lib_id "Switch:SW_Push") (at 234.95 104.14 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "e4363a35-db1e-4fe2-b3c4-d8b543c82b1e") (property "Reference" "SW3" (at 234.95 98.171 0) (effects (font (size 1.143 1.143))))(property "Value" "B3U-1000P" (at 234.95 99.949 0) (effects (font (size 1.143 1.143))))(property "Footprint" "Button_Switch_SMD:SW_SPST_B3U-1000P" (at 234.95 104.14 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "https://components.omron.com/us-en/products/switches/B3U" (at 234.95 104.14 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "270c983d-a926-4c93-a834-185a1d97d7e3"))(pin "2" (uuid "c477de8b-2408-4f6e-ad28-81ddeeef1cac"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "SW3") (unit 1)))))
+  (wire (pts (xy 229.87 104.14) (xy 218.44 104.14)) (stroke (width 0) (type default)) (uuid "311f737f-33bf-482e-ba36-5f4bb21488db"))
+  (label "PWR_KEY_N" (at 218.44 104.14 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "4c5bb02d-def3-411c-8697-b916c77cd4e3"))
+  (wire (pts (xy 240.03 104.14) (xy 242.57 104.14)) (stroke (width 0) (type default)) (uuid "24cd5753-3111-4837-bbf0-9131a6ff1a2e"))
+  (label "GND" (at 242.57 104.14 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "2c443b8a-87d2-41cb-bde4-a995a37f516e"))
+  (symbol (lib_id "Device:R") (at 234.95 90.17 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "2966a7f5-c0fa-4ebc-a2ca-617fe1f86c6c") (property "Reference" "R26" (at 231.775 87.503 90) (effects (font (size 1.143 1.143))))(property "Value" "100k" (at 238.379 87.503 90) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 234.95 90.17 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 234.95 90.17 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "e9e05f06-87d6-4fad-9de0-2d228057dbdf"))(pin "2" (uuid "7590aca9-af46-40ff-8a17-82c555531778"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R26") (unit 1)))))
+  (wire (pts (xy 231.14 90.17) (xy 220.98 90.17)) (stroke (width 0) (type default)) (uuid "12195044-add6-4510-bd35-1a30fb8c9811"))
+  (label "VBAT" (at 220.98 90.17 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "0c37cbac-a6d8-4c4d-bd2d-990a72b0df4c"))
+  (wire (pts (xy 238.76 90.17) (xy 242.57 90.17)) (stroke (width 0) (type default)) (uuid "c6f7d59e-add7-4e18-856b-8d89cb9aa71c"))
+  (label "PWR_KEY_N" (at 242.57 90.17 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "9559e656-c92f-41fa-b447-8360bae8074c"))
+  (text "Encoder A/B use MCU pull-ups while awake. Turn pull-ups off in Power-Down." (at 129.54 118.11 0) (effects (font (size 1.04 1.04)) (justify left)) (uuid "14d7a6ca-c144-4f43-857b-33ae2d84ac28"))
+  (text "SW3 shorts PF2 to GND. Configure falling-edge wake; debounce in firmware." (at 129.54 123.19 0) (effects (font (size 1.04 1.04)) (justify left)) (uuid "300fb976-c5a0-47ac-bae2-dcd5979a1d57"))
+  (symbol (lib_id "Device:Battery_Cell") (at 281.94 53.34 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "6ddca2c9-dfeb-43f5-a2db-ba5b438445a0") (property "Reference" "BT1" (at 289.56 49.53 0) (effects (font (size 1.143 1.143))))(property "Value" "CR2450N / SMTU2450N-LF" (at 298.45 55.88 0) (effects (font (size 1.143 1.143))))(property "Footprint" "LightMeter:Renata_SMTU2450N-LF" (at 281.94 53.34 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "https://www.renata.com/en-cn/products/battery-holders/smtu2450n-lf/" (at 281.94 53.34 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "f68a7c06-db05-4784-8f2f-9a221414a1b5"))(pin "2" (uuid "e41120b5-5c87-4a98-b770-28061f0e2c23"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "BT1") (unit 1)))))
+  (wire (pts (xy 281.94 48.26) (xy 281.94 41.91)) (stroke (width 0) (type default)) (uuid "2a5287e4-0ada-4ed3-86fd-5fd261765e28"))
+  (label "VBAT" (at 281.94 41.91 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "e6acf65e-3259-4c2d-aa6c-4514f2a548d8"))
+  (wire (pts (xy 281.94 55.88) (xy 281.94 62.23)) (stroke (width 0) (type default)) (uuid "5d9a9663-9f6e-4578-9e07-e81d0a1bc6a3"))
+  (label "GND" (at 281.94 62.23 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "b588fdc9-5e0f-4d1d-bee9-78afacfea5b7"))
+  (symbol (lib_id "power:PWR_FLAG") (at 269.24 44.45 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "afc7cf33-66a4-48db-9239-40a420ec270a") (property "Reference" "#FLG001" (at 269.24 38.481 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Value" "PWR_FLAG" (at 269.24 40.259 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Footprint" "" (at 269.24 44.45 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 269.24 44.45 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "38494007-ba9a-4b87-87c4-bd199b68f3ff"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "#FLG001") (unit 1)))))
+  (wire (pts (xy 269.24 44.45) (xy 269.24 49.53)) (stroke (width 0) (type default)) (uuid "2fb413d3-89f3-4979-aadf-162d22c6578f"))
+  (label "VBAT" (at 269.24 49.53 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "7dd7e51f-154d-4cf6-9361-c2dea251bbc2"))
+  (symbol (lib_id "power:PWR_FLAG") (at 269.24 62.23 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "82b9e88b-7bb5-4dce-a97d-7efc3ddd354c") (property "Reference" "#FLG002" (at 269.24 56.261 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Value" "PWR_FLAG" (at 269.24 58.039 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Footprint" "" (at 269.24 62.23 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 269.24 62.23 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "18b865f2-e7d5-4f69-821a-a259972ec2a1"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "#FLG002") (unit 1)))))
+  (wire (pts (xy 269.24 62.23) (xy 269.24 67.31)) (stroke (width 0) (type default)) (uuid "bb79f2d1-47aa-4046-8f22-a5851cb64529"))
+  (label "GND" (at 269.24 67.31 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "6fb523d3-78ff-4b6b-855b-ef1c0387714a"))
+  (symbol (lib_id "Connector:TestPoint") (at 334.01 54.61 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "5a0f3908-0fe4-4664-95fc-a5e6f7b2d1de") (property "Reference" "TP2" (at 331.724 47.879 0) (effects (font (size 1.143 1.143))))(property "Value" "VBAT" (at 337.82 47.879 0) (effects (font (size 1.143 1.143))))(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 334.01 54.61 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 334.01 54.61 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "63424e21-ebcf-4fe7-b3e7-098e2224e7ba"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "TP2") (unit 1)))))
+  (wire (pts (xy 334.01 54.61) (xy 334.01 58.42)) (stroke (width 0) (type default)) (uuid "36bbbfc4-955d-43e2-83eb-7fc4a96c254d"))
+  (label "VBAT" (at 334.01 58.42 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "526d963b-809f-4af2-a39c-4785d2654c45"))
+  (symbol (lib_id "Connector:TestPoint") (at 350.52 54.61 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "9628239a-86b5-42d5-91c4-12f449c57b3c") (property "Reference" "TP3" (at 348.234 47.879 0) (effects (font (size 1.143 1.143))))(property "Value" "GND" (at 354.33 47.879 0) (effects (font (size 1.143 1.143))))(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 350.52 54.61 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 350.52 54.61 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "4018f5d0-270e-439e-8f8a-8fd242b2792c"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "TP3") (unit 1)))))
+  (wire (pts (xy 350.52 54.61) (xy 350.52 58.42)) (stroke (width 0) (type default)) (uuid "c4f04d50-ec65-401c-8b25-575ed9175918"))
+  (label "GND" (at 350.52 58.42 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "54d3ee0d-69e8-494b-bcc3-9c1d1e841e62"))
+  (symbol (lib_id "Connector:TestPoint") (at 367.03 54.61 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "1f6512d2-8b18-4668-983c-ec1cd0918477") (property "Reference" "TP4" (at 364.744 47.879 0) (effects (font (size 1.143 1.143))))(property "Value" "BAT+" (at 370.84 47.879 0) (effects (font (size 1.143 1.143))))(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 367.03 54.61 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 367.03 54.61 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "b92b27ef-8e41-4927-8d41-7f66c1f3370b"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "TP4") (unit 1)))))
+  (wire (pts (xy 367.03 54.61) (xy 367.03 58.42)) (stroke (width 0) (type default)) (uuid "ce8ef2fd-9a0e-431d-955d-f5e711612e7e"))
+  (label "VBAT" (at 367.03 58.42 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "b1f721d3-c8a5-4e4b-b343-fdb20a69145e"))
+  (symbol (lib_id "Connector:TestPoint") (at 383.54 54.61 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "09217c7c-be32-4c4e-80ef-ea208e3c6bf7") (property "Reference" "TP5" (at 381.254 47.879 0) (effects (font (size 1.143 1.143))))(property "Value" "BAT-" (at 387.35 47.879 0) (effects (font (size 1.143 1.143))))(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 383.54 54.61 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 383.54 54.61 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "445ff1ba-4c12-419e-b163-68400950071c"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "TP5") (unit 1)))))
+  (wire (pts (xy 383.54 54.61) (xy 383.54 58.42)) (stroke (width 0) (type default)) (uuid "18a144e3-0585-4c1d-8c9a-f4ff101d35dd"))
+  (label "GND" (at 383.54 58.42 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "d0aa82e5-02f9-45f0-9d7a-a82153694d5c"))
+  (text "Remove CR2450N before applying 3.0 V at J1.2 or TP2." (at 257.81 68.58 0) (effects (font (size 1.04 1.04)) (justify left)) (uuid "d70762c3-8f50-4fed-b021-8250767b8121"))
+  (text "BT1 fits on the rear carrier. Two wires: BT1.1 to TP4, BT1.2 to TP5." (at 257.81 72.39 0) (effects (font (size 1.04 1.04)) (justify left)) (uuid "32d145e5-631a-4008-9fec-ae39c2bc0475"))
+  (text "DECOUPLING AND DISPLAY RESERVOIR" (at 256.54 77.47 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left)) (uuid "58314e10-bb7d-48ea-bf4a-a844139d4513"))
+  (polyline (pts (xy 256.54 81.28) (xy 394.97 81.28)) (stroke (width 0.254) (type default)) (fill (type none)) (uuid "d3b4033c-2d59-4e0d-9ac6-a2aaceb1f564"))
+  (symbol (lib_id "Device:C") (at 274.32 97.79 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "a944cb00-b185-4d2f-b2f0-778a00731b7d") (property "Reference" "C1" (at 278.257 95.758 0) (effects (font (size 1.143 1.143))))(property "Value" "100n" (at 279.908 99.568 0) (effects (font (size 1.143 1.143))))(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 274.32 97.79 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 274.32 97.79 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "82457a47-92f8-4acc-aec6-092c83c55441"))(pin "2" (uuid "8ccf3e60-1994-43df-8af3-808215b3e6fe"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "C1") (unit 1)))))
+  (wire (pts (xy 274.32 93.98) (xy 274.32 90.17)) (stroke (width 0) (type default)) (uuid "11cc8203-6934-439f-b215-165d2459c191"))
+  (label "VBAT" (at 274.32 90.17 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "b653684d-4445-42bf-a94d-7719740a0f9d"))
+  (wire (pts (xy 274.32 101.6) (xy 274.32 105.41)) (stroke (width 0) (type default)) (uuid "0b9ace3d-a478-42a7-afbe-47828d7f6de8"))
+  (label "GND" (at 274.32 105.41 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "ddeb522b-ee27-4bf3-ba13-de32cb4ead72"))
+  (text "U1.14" (at 271.145 106.68 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "10cf8c80-a6b6-45da-bad0-4415dd53f3f0"))
+  (symbol (lib_id "Device:C") (at 306.07 97.79 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "2bbedf76-d8ee-46fe-8fa2-7a34fc5af4c5") (property "Reference" "C2" (at 310.007 95.758 0) (effects (font (size 1.143 1.143))))(property "Value" "100n" (at 311.658 99.568 0) (effects (font (size 1.143 1.143))))(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 306.07 97.79 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 306.07 97.79 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "81fa001f-9523-41f2-a837-bd1a4222087d"))(pin "2" (uuid "a2bc6674-cd22-4522-b962-52c8b0c502d9"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "C2") (unit 1)))))
+  (wire (pts (xy 306.07 93.98) (xy 306.07 90.17)) (stroke (width 0) (type default)) (uuid "1ce57110-9109-435e-be99-e0b9d71687bb"))
+  (label "VBAT" (at 306.07 90.17 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "6428f721-0b3d-4e06-bfa1-05ba3d66182c"))
+  (wire (pts (xy 306.07 101.6) (xy 306.07 105.41)) (stroke (width 0) (type default)) (uuid "869bcaaa-9d95-4a49-b78e-1c0802e8db61"))
+  (label "GND" (at 306.07 105.41 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "ec52f40a-7a39-4e35-b4d6-27d53cb2b2c3"))
+  (text "U1.42" (at 302.895 106.68 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "679c598c-b458-462b-aa9c-612a9b42cfab"))
+  (symbol (lib_id "Device:C") (at 337.82 97.79 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "681256cf-2135-43b7-9324-562db60a3583") (property "Reference" "C3" (at 341.757 95.758 0) (effects (font (size 1.143 1.143))))(property "Value" "100n" (at 343.408 99.568 0) (effects (font (size 1.143 1.143))))(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 337.82 97.79 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 337.82 97.79 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "623e4e11-bfef-4804-86fa-c76d4414d02e"))(pin "2" (uuid "b3f1748c-4bef-49df-aa85-ea3435e23064"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "C3") (unit 1)))))
+  (wire (pts (xy 337.82 93.98) (xy 337.82 90.17)) (stroke (width 0) (type default)) (uuid "aa48257c-c03e-4d0f-8c8f-d8e8af114263"))
+  (label "VBAT" (at 337.82 90.17 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "c9cce25c-1a55-4c36-9151-06e1381dc6e7"))
+  (wire (pts (xy 337.82 101.6) (xy 337.82 105.41)) (stroke (width 0) (type default)) (uuid "640acdad-d4cc-428d-9388-32a782539a6c"))
+  (label "GND" (at 337.82 105.41 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "bcd1457a-11ac-4246-b13a-2b17175cbfe1"))
+  (text "U1.28" (at 334.645 106.68 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "11552395-72e9-4a72-a486-b39162fb44a2"))
+  (symbol (lib_id "Device:C") (at 369.57 97.79 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "94465024-cebb-4d63-8533-351598036178") (property "Reference" "C5" (at 373.507 95.758 0) (effects (font (size 1.143 1.143))))(property "Value" "47u" (at 375.158 99.568 0) (effects (font (size 1.143 1.143))))(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 369.57 97.79 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 369.57 97.79 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "ac6811b5-3542-4e40-8317-2726ba140210"))(pin "2" (uuid "ce0b9a76-14b3-4d65-8418-15d981dcf51a"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "C5") (unit 1)))))
+  (wire (pts (xy 369.57 93.98) (xy 369.57 90.17)) (stroke (width 0) (type default)) (uuid "d346e5a1-099a-48b2-9d32-2b98fe1826eb"))
+  (label "VBAT" (at 369.57 90.17 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "4557c4a7-a2b0-4430-b502-5bdb39ce1668"))
+  (wire (pts (xy 369.57 101.6) (xy 369.57 105.41)) (stroke (width 0) (type default)) (uuid "ca0d33ee-5301-4404-ba6f-d3425a0e49ea"))
+  (label "GND" (at 369.57 105.41 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "48fb362a-23bf-4759-825c-1c4b63a3a015"))
+  (text "LED scan" (at 366.395 106.68 0) (effects (font (size 1.02 1.02)) (justify left)) (uuid "97bd84b5-565a-4b82-b551-9041847bc45a"))
+  (text "C5: 47 uF, 6.3 V, X5R. Check effective capacitance at 3 V." (at 257.81 118.11 0) (effects (font (size 1.04 1.04)) (justify left)) (uuid "77270644-2c32-41ad-a83c-94abf5cc99eb"))
+  (text "15 x 7 RED DISPLAY  /  COLUMN ANODES" (at 25.4 132.08 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left)) (uuid "00963980-6c42-4035-9bcf-37a1fc24f292"))
+  (polyline (pts (xy 25.4 135.89) (xy 394.97 135.89)) (stroke (width 0.254) (type default)) (fill (type none)) (uuid "e7a29ee4-ac37-4641-b191-77208e6595a3"))
+  (symbol (lib_id "LightMeter:TA07-11SURKWA") (at 83.82 157.48 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "701a733b-e3b5-4e04-95bb-d95410cefc3c") (property "Reference" "DS1" (at 72.39 144.78 0) (effects (font (size 1.143 1.143))))(property "Value" "TA07-11SURKWA" (at 83.82 144.78 0) (effects (font (size 1.143 1.143))))(property "Footprint" "LightMeter:Kingbright_TA07-11SURKWA" (at 83.82 157.48 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/spec/TA07-11SURKWA.pdf" (at 83.82 157.48 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "2dcc15b6-1150-46ef-9f69-a747d258d559"))(pin "3" (uuid "84e3c134-6f52-45b0-a1c1-cdc3473304c0"))(pin "10" (uuid "3435ad65-27d9-4ed9-8be3-f0fb952ccd63"))(pin "7" (uuid "4589c828-31bc-4837-b4db-9123ac0bf4b9"))(pin "8" (uuid "8e628fc0-958a-4394-9505-83bc934a5d0b"))(pin "12" (uuid "4b1a7b93-80c1-4c44-bf5c-8e30b153c073"))(pin "11" (uuid "ee9513bf-1922-4b7a-b77d-bdc87044b719"))(pin "2" (uuid "80ec468b-7ecf-4f3f-a6dd-ce5dd0319bdc"))(pin "9" (uuid "fbbd708c-3efd-4f35-be5a-7f5b51ac72f4"))(pin "4" (uuid "563fb5f1-1412-4509-98ad-c987fa77327e"))(pin "5" (uuid "78696869-27b8-4d1e-a1a9-ce26d1d9f414"))(pin "6" (uuid "39eea0e4-f1df-457d-98f2-b5b8af654e0f"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "DS1") (unit 1)))))
+  (wire (pts (xy 68.58 149.86) (xy 58.42 149.86)) (stroke (width 0) (type default)) (uuid "88c0a55b-a968-4ac1-ae95-26f1dedd92fd"))
+  (label "AN01" (at 58.42 149.86 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "37606a61-74b0-4b4a-a22b-8654973c640e"))
+  (symbol (lib_id "Device:R") (at 83.82 185.42 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "181897a4-c122-4d87-a01a-2a830ca73460") (property "Reference" "R1" (at 80.645 182.753 90) (effects (font (size 1.143 1.143))))(property "Value" "2.2k" (at 87.249 182.753 90) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 83.82 185.42 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 83.82 185.42 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "cacb1e42-6bee-4298-95a0-66ac3b03c0e9"))(pin "2" (uuid "c5ac43e0-3cb5-458b-a298-48c8b209e7ce"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R1") (unit 1)))))
+  (wire (pts (xy 80.01 185.42) (xy 69.85 185.42)) (stroke (width 0) (type default)) (uuid "f0d31836-ad9b-4744-95fb-2cf2e9b45bc6"))
+  (label "COL01" (at 69.85 185.42 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "00a8d8f9-8133-4f96-8944-4def849c2567"))
+  (wire (pts (xy 87.63 185.42) (xy 91.44 185.42)) (stroke (width 0) (type default)) (uuid "8eb2ec89-b65b-464e-a7fe-8328a673f3cf"))
+  (label "AN01" (at 91.44 185.42 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "d4d1afe2-0db2-4407-8b1b-0407550f1bbf"))
+  (wire (pts (xy 68.58 152.4) (xy 58.42 152.4)) (stroke (width 0) (type default)) (uuid "9f62f582-9d5f-41bb-a042-aa4b4ef323ba"))
+  (label "AN02" (at 58.42 152.4 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "72c43d3f-2e76-40d0-8c41-a20c7b6ea88f"))
+  (symbol (lib_id "Device:R") (at 83.82 191.77 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "acbe0413-9216-45b5-8a40-c851c2020603") (property "Reference" "R2" (at 80.645 189.103 90) (effects (font (size 1.143 1.143))))(property "Value" "2.2k" (at 87.249 189.103 90) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 83.82 191.77 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 83.82 191.77 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "5d8dd108-9b55-47c6-aeae-03d8bfe5ec53"))(pin "2" (uuid "dfc9fe56-0933-4186-b9d0-955c8c1e7e19"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R2") (unit 1)))))
+  (wire (pts (xy 80.01 191.77) (xy 69.85 191.77)) (stroke (width 0) (type default)) (uuid "fa99f748-c044-4a92-a38a-4b86718b3058"))
+  (label "COL02" (at 69.85 191.77 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "b113360d-f2c1-4607-87d2-dfa370a36f50"))
+  (wire (pts (xy 87.63 191.77) (xy 91.44 191.77)) (stroke (width 0) (type default)) (uuid "0900c265-b701-4cb3-abb4-f8f6ebe792b2"))
+  (label "AN02" (at 91.44 191.77 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "0f128513-6369-43a9-af2b-90d6c2dbdf80"))
+  (wire (pts (xy 68.58 154.94) (xy 58.42 154.94)) (stroke (width 0) (type default)) (uuid "3ed01e99-2fd2-4a57-ba28-20d11c0954c8"))
+  (label "AN03" (at 58.42 154.94 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "632d86fe-57d0-47d2-bab5-876bc57dfaaa"))
+  (symbol (lib_id "Device:R") (at 83.82 198.12 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "b96a43ec-5bc3-4d1c-ba3d-6fd5f2835c17") (property "Reference" "R3" (at 80.645 195.453 90) (effects (font (size 1.143 1.143))))(property "Value" "2.2k" (at 87.249 195.453 90) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 83.82 198.12 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 83.82 198.12 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "efdaa670-d1b4-4ac7-aec7-f01607933950"))(pin "2" (uuid "92ca8dfb-47d5-4c39-adea-356ff1ffecb4"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R3") (unit 1)))))
+  (wire (pts (xy 80.01 198.12) (xy 69.85 198.12)) (stroke (width 0) (type default)) (uuid "0cbf0825-2610-4564-932c-679264279acd"))
+  (label "COL03" (at 69.85 198.12 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "e31f34e9-ec54-4263-a136-230b936c2576"))
+  (wire (pts (xy 87.63 198.12) (xy 91.44 198.12)) (stroke (width 0) (type default)) (uuid "14253beb-468f-44e0-8890-c84f358500c5"))
+  (label "AN03" (at 91.44 198.12 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "a02a4679-1d85-4842-9d4e-fb41b6a0f96a"))
+  (wire (pts (xy 68.58 157.48) (xy 58.42 157.48)) (stroke (width 0) (type default)) (uuid "c05333bf-dd1a-43e7-ac5d-fc3ca4f3d844"))
+  (label "AN04" (at 58.42 157.48 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "c8674906-bdd8-4936-91b8-4789e16615c9"))
+  (symbol (lib_id "Device:R") (at 83.82 204.47 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "28fbc166-3534-42c3-b414-941bbf90a6ba") (property "Reference" "R4" (at 80.645 201.803 90) (effects (font (size 1.143 1.143))))(property "Value" "2.2k" (at 87.249 201.803 90) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 83.82 204.47 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 83.82 204.47 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "7f7795e4-1c66-4a93-8198-48f781f9717d"))(pin "2" (uuid "854102bc-9cb7-4331-89f4-49e158b2f070"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R4") (unit 1)))))
+  (wire (pts (xy 80.01 204.47) (xy 69.85 204.47)) (stroke (width 0) (type default)) (uuid "d3d7a18d-7aa7-4634-b7dc-8794796cf6c8"))
+  (label "COL04" (at 69.85 204.47 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "333dfe3e-7816-45dc-a0c7-dd6a69aa72fd"))
+  (wire (pts (xy 87.63 204.47) (xy 91.44 204.47)) (stroke (width 0) (type default)) (uuid "9d038a56-ac9b-4939-8724-3093d0ed8e06"))
+  (label "AN04" (at 91.44 204.47 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "e82b780e-af35-4709-ab3f-0d1f62d1e5e1"))
+  (wire (pts (xy 68.58 160.02) (xy 58.42 160.02)) (stroke (width 0) (type default)) (uuid "d4bf0339-83c1-412b-ba13-c07dc3c5bf69"))
+  (label "AN05" (at 58.42 160.02 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "2ec67891-e292-4e56-ad7c-68147cba5822"))
+  (symbol (lib_id "Device:R") (at 83.82 210.82 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "8951bd55-6a50-41eb-83bb-8774af7b743c") (property "Reference" "R5" (at 80.645 208.153 90) (effects (font (size 1.143 1.143))))(property "Value" "2.2k" (at 87.249 208.153 90) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 83.82 210.82 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 83.82 210.82 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "bae535d5-5c29-4dd0-aeff-62a0788a9204"))(pin "2" (uuid "05e5cc76-7342-4ad1-b20f-76d31bdca3d4"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R5") (unit 1)))))
+  (wire (pts (xy 80.01 210.82) (xy 69.85 210.82)) (stroke (width 0) (type default)) (uuid "291b3d9e-67dd-48d8-a006-44c617d2a5d1"))
+  (label "COL05" (at 69.85 210.82 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "6bebeaa1-13f9-4a11-8eca-2991ae717f3b"))
+  (wire (pts (xy 87.63 210.82) (xy 91.44 210.82)) (stroke (width 0) (type default)) (uuid "e95bd637-b01a-4289-b980-1c4924dd505b"))
+  (label "AN05" (at 91.44 210.82 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "aa1a22f7-7ad9-4aed-8ce9-a046283c5210"))
+  (wire (pts (xy 99.06 149.86) (xy 102.87 149.86)) (stroke (width 0) (type default)) (uuid "5b483c68-ce5a-4403-89b5-643690f7f50a"))
+  (label "K1" (at 102.87 149.86 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "666e8b2c-b10f-4479-942e-f952dbc43dfc"))
+  (wire (pts (xy 99.06 152.4) (xy 102.87 152.4)) (stroke (width 0) (type default)) (uuid "db6813f7-0d51-4e81-94e2-feb6ef0352a2"))
+  (label "K2" (at 102.87 152.4 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "20b3001d-4c27-4e38-93d0-cf23d0e2d6f2"))
+  (wire (pts (xy 99.06 154.94) (xy 102.87 154.94)) (stroke (width 0) (type default)) (uuid "e85f8aec-e1c4-4493-9651-60851258a6b5"))
+  (label "K3" (at 102.87 154.94 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "c3157f78-cce8-4774-b147-5f8d96e0837e"))
+  (wire (pts (xy 99.06 157.48) (xy 102.87 157.48)) (stroke (width 0) (type default)) (uuid "4baae7b0-22a9-4e2c-9e3d-5fb03f41a5a6"))
+  (label "K4" (at 102.87 157.48 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "94745a84-afd8-4890-acfc-9db674e5b596"))
+  (wire (pts (xy 99.06 160.02) (xy 102.87 160.02)) (stroke (width 0) (type default)) (uuid "9690bae7-c14a-4d44-b551-0558c31ea6ab"))
+  (label "K5" (at 102.87 160.02 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "a1288f3f-371d-4d0d-b4e5-573d1db2fa94"))
+  (wire (pts (xy 99.06 162.56) (xy 102.87 162.56)) (stroke (width 0) (type default)) (uuid "58e9678e-de44-4c3e-965f-66494c47c8ef"))
+  (label "K6" (at 102.87 162.56 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "aeb63132-5325-4eef-b7ad-d1c572d0aaed"))
+  (wire (pts (xy 99.06 165.1) (xy 102.87 165.1)) (stroke (width 0) (type default)) (uuid "e329a717-3901-42d4-b5e7-f6cc9250eb10"))
+  (label "K7" (at 102.87 165.1 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "fba08553-e225-4774-a2a1-3c18b4596b75"))
+  (text "LEFT MODULE" (at 74.93 171.45 0) (effects (font (size 1.08 1.08)) (justify left)) (uuid "84e260d2-6aa5-4f13-afa5-ce30b19751a2"))
+  (symbol (lib_id "LightMeter:TA07-11SURKWA") (at 208.28 157.48 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "37781932-7798-4cfa-adce-3419eef3a5e2") (property "Reference" "DS2" (at 196.85 144.78 0) (effects (font (size 1.143 1.143))))(property "Value" "TA07-11SURKWA" (at 208.28 144.78 0) (effects (font (size 1.143 1.143))))(property "Footprint" "LightMeter:Kingbright_TA07-11SURKWA" (at 208.28 157.48 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/spec/TA07-11SURKWA.pdf" (at 208.28 157.48 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "00758fea-aeaf-43ad-9604-c36712a6756f"))(pin "3" (uuid "cb3be3dc-9faa-4264-bf38-707270241576"))(pin "10" (uuid "4c323c45-0aca-42fb-afe3-44c724993e5d"))(pin "7" (uuid "121b0a08-4bb2-4b99-b642-b3e3423d5c43"))(pin "8" (uuid "b828cf18-d56a-468b-afc3-0fd7008282d0"))(pin "12" (uuid "6c190af4-61be-4df6-8cc7-162bb4e1e5ff"))(pin "11" (uuid "833fd243-7717-4977-938b-160faf92d767"))(pin "2" (uuid "6ec13c77-09f2-4121-a91f-c04878f57063"))(pin "9" (uuid "85001c18-bf5b-4228-85b1-c6859372c818"))(pin "4" (uuid "1b4c33ce-4dcd-4221-beb4-1a9ac11a1107"))(pin "5" (uuid "d77c87b5-6e69-4785-9a53-7c8b5321898a"))(pin "6" (uuid "65fcb922-9271-4d2b-a43e-2264a7035b04"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "DS2") (unit 1)))))
+  (wire (pts (xy 193.04 149.86) (xy 182.88 149.86)) (stroke (width 0) (type default)) (uuid "ba493afd-8578-485e-a755-1b2ae81ddb48"))
+  (label "AN06" (at 182.88 149.86 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "61b15781-fbce-47cc-ac3a-cdf1777b7d2d"))
+  (symbol (lib_id "Device:R") (at 208.28 185.42 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "b7ac5dbd-88ee-4837-835e-426210048442") (property "Reference" "R6" (at 205.105 182.753 90) (effects (font (size 1.143 1.143))))(property "Value" "2.2k" (at 211.709 182.753 90) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 208.28 185.42 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 208.28 185.42 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "68924c19-4750-4712-95d0-b7f4a1be032c"))(pin "2" (uuid "54b3d2dc-f9d0-4231-8215-64c7f1dfb518"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R6") (unit 1)))))
+  (wire (pts (xy 204.47 185.42) (xy 194.31 185.42)) (stroke (width 0) (type default)) (uuid "3a34fb63-297e-4d4d-9510-2596e267d08c"))
+  (label "COL06" (at 194.31 185.42 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "ef0ae08d-ba53-4214-92dc-ae7453f6774f"))
+  (wire (pts (xy 212.09 185.42) (xy 215.9 185.42)) (stroke (width 0) (type default)) (uuid "09738ef9-28a8-49b6-bb33-676bd8021d8e"))
+  (label "AN06" (at 215.9 185.42 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "6dfb2e35-4b1a-4c92-99f1-d9a25d782272"))
+  (wire (pts (xy 193.04 152.4) (xy 182.88 152.4)) (stroke (width 0) (type default)) (uuid "53535fe4-d889-4d4c-92d6-ce6216274d3c"))
+  (label "AN07" (at 182.88 152.4 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "50489977-26c1-4d5e-822c-725161edc284"))
+  (symbol (lib_id "Device:R") (at 208.28 191.77 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "911c0db3-bf8a-40a4-8058-a08a23e4a5d9") (property "Reference" "R7" (at 205.105 189.103 90) (effects (font (size 1.143 1.143))))(property "Value" "2.2k" (at 211.709 189.103 90) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 208.28 191.77 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 208.28 191.77 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "bc373887-b2d5-43dd-8bc3-e044cc3d8367"))(pin "2" (uuid "f90572dc-c776-442a-aaa7-8c9deae0aaf0"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R7") (unit 1)))))
+  (wire (pts (xy 204.47 191.77) (xy 194.31 191.77)) (stroke (width 0) (type default)) (uuid "0d821001-143e-4942-bc3d-7c3400782a96"))
+  (label "COL07" (at 194.31 191.77 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "57007c5d-4a03-418a-9fcb-0529bed58db4"))
+  (wire (pts (xy 212.09 191.77) (xy 215.9 191.77)) (stroke (width 0) (type default)) (uuid "70f536d5-e333-44be-afed-2ffd79c00868"))
+  (label "AN07" (at 215.9 191.77 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "fa863350-1f1a-41c9-89fb-fde376b938d1"))
+  (wire (pts (xy 193.04 154.94) (xy 182.88 154.94)) (stroke (width 0) (type default)) (uuid "92c7f2ce-6946-4e37-851c-5d2d181bded7"))
+  (label "AN08" (at 182.88 154.94 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "3ee0973d-79c1-4d75-a13f-953d0cdeb97c"))
+  (symbol (lib_id "Device:R") (at 208.28 198.12 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "813f8758-84a3-401c-83a7-1c66e3234cda") (property "Reference" "R8" (at 205.105 195.453 90) (effects (font (size 1.143 1.143))))(property "Value" "2.2k" (at 211.709 195.453 90) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 208.28 198.12 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 208.28 198.12 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "0548e68b-f7f0-415c-b5d8-41697f0cf000"))(pin "2" (uuid "347b54ed-00f4-4cc8-8c13-06557fb95d18"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R8") (unit 1)))))
+  (wire (pts (xy 204.47 198.12) (xy 194.31 198.12)) (stroke (width 0) (type default)) (uuid "33104fcc-b0b7-4b87-b5c9-2d6c608e1507"))
+  (label "COL08" (at 194.31 198.12 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "4675cad0-64d0-45ea-884f-4b3a2a6c64eb"))
+  (wire (pts (xy 212.09 198.12) (xy 215.9 198.12)) (stroke (width 0) (type default)) (uuid "52326259-ceb4-4df6-aaf2-8ec8a1ea1236"))
+  (label "AN08" (at 215.9 198.12 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "3cbee753-54de-40df-b0be-8b4af07299c3"))
+  (wire (pts (xy 193.04 157.48) (xy 182.88 157.48)) (stroke (width 0) (type default)) (uuid "2c800799-ef21-4b09-adac-c90f8cdd9bf9"))
+  (label "AN09" (at 182.88 157.48 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "f7e0abae-f3b1-4995-bbbf-6a27a138c789"))
+  (symbol (lib_id "Device:R") (at 208.28 204.47 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "7a72dbbd-e71f-4a47-b660-f9ba6d274034") (property "Reference" "R9" (at 205.105 201.803 90) (effects (font (size 1.143 1.143))))(property "Value" "2.2k" (at 211.709 201.803 90) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 208.28 204.47 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 208.28 204.47 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "6e15ad83-8db7-469a-8f64-7ee44b798386"))(pin "2" (uuid "518d7fbc-3dd8-4e47-b6b3-3566add44168"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R9") (unit 1)))))
+  (wire (pts (xy 204.47 204.47) (xy 194.31 204.47)) (stroke (width 0) (type default)) (uuid "9c311e6f-0de2-4e01-a9af-17dc35eabcae"))
+  (label "COL09" (at 194.31 204.47 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "c59d5bc4-aeba-4122-8592-34ea6bdd0ac3"))
+  (wire (pts (xy 212.09 204.47) (xy 215.9 204.47)) (stroke (width 0) (type default)) (uuid "342d8c9c-9ee4-4171-977b-dd19c596ad29"))
+  (label "AN09" (at 215.9 204.47 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "bb0b2f66-58f9-49e6-a5c0-c3219c7a6523"))
+  (wire (pts (xy 193.04 160.02) (xy 182.88 160.02)) (stroke (width 0) (type default)) (uuid "5a28734d-09aa-4819-8777-b22b3ca3bf5a"))
+  (label "AN10" (at 182.88 160.02 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "84e5def1-070e-428a-85f1-0d472847226e"))
+  (symbol (lib_id "Device:R") (at 208.28 210.82 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "127ec8dd-0f6a-47a5-8ccc-27644fe700ca") (property "Reference" "R10" (at 205.105 208.153 90) (effects (font (size 1.143 1.143))))(property "Value" "2.2k" (at 211.709 208.153 90) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 208.28 210.82 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 208.28 210.82 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "58d6d8ed-07c6-408b-8a27-10c0bc76087c"))(pin "2" (uuid "cf5f9602-7e4a-4923-b5c1-cb0bb7f9fb53"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R10") (unit 1)))))
+  (wire (pts (xy 204.47 210.82) (xy 194.31 210.82)) (stroke (width 0) (type default)) (uuid "eed4a0a5-638b-4136-bf7a-7567ee05230b"))
+  (label "COL10" (at 194.31 210.82 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "0e47f948-ab84-4997-9b9b-3dacdb5d141d"))
+  (wire (pts (xy 212.09 210.82) (xy 215.9 210.82)) (stroke (width 0) (type default)) (uuid "13a02cd2-dbad-4ca9-b626-486854558852"))
+  (label "AN10" (at 215.9 210.82 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "27ce5539-9e77-4226-b13a-31291bc9c773"))
+  (wire (pts (xy 223.52 149.86) (xy 227.33 149.86)) (stroke (width 0) (type default)) (uuid "f6149960-02dc-4565-a2f1-e5f0ed6afd80"))
+  (label "K1" (at 227.33 149.86 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "adbaf814-ff6f-40a5-92b4-89705a9405be"))
+  (wire (pts (xy 223.52 152.4) (xy 227.33 152.4)) (stroke (width 0) (type default)) (uuid "38f72a1a-edba-46be-bcd5-f00d2d641817"))
+  (label "K2" (at 227.33 152.4 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "23e7d869-1bc1-43b3-b206-2f6747d11ac9"))
+  (wire (pts (xy 223.52 154.94) (xy 227.33 154.94)) (stroke (width 0) (type default)) (uuid "8f8e19d6-d124-4b63-8160-738ef02c7430"))
+  (label "K3" (at 227.33 154.94 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "f59d0ee1-f824-419c-9008-a93a17b64212"))
+  (wire (pts (xy 223.52 157.48) (xy 227.33 157.48)) (stroke (width 0) (type default)) (uuid "ab2375fc-c4c1-4a03-a3c6-4373a4ac9ff5"))
+  (label "K4" (at 227.33 157.48 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "b8e38030-e16f-469b-8c99-ae9946dfde53"))
+  (wire (pts (xy 223.52 160.02) (xy 227.33 160.02)) (stroke (width 0) (type default)) (uuid "a1db7b4b-7637-4b86-a61f-75a03eb802d2"))
+  (label "K5" (at 227.33 160.02 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "afde0ca2-cd61-4293-ba04-fb5c1647abfb"))
+  (wire (pts (xy 223.52 162.56) (xy 227.33 162.56)) (stroke (width 0) (type default)) (uuid "bb3f6bf4-b3e4-4b32-b3e9-96a1cfdcdf20"))
+  (label "K6" (at 227.33 162.56 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "f222753b-c372-45f9-9625-fda39b101d81"))
+  (wire (pts (xy 223.52 165.1) (xy 227.33 165.1)) (stroke (width 0) (type default)) (uuid "3fdc6501-af51-48b2-a946-a8679bb4121c"))
+  (label "K7" (at 227.33 165.1 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "d4699485-4f0f-43fa-b7b5-0499a3e36134"))
+  (text "CENTER MODULE" (at 199.39 171.45 0) (effects (font (size 1.08 1.08)) (justify left)) (uuid "5f833ffc-8cf5-40fa-bef7-0b82ccd86733"))
+  (symbol (lib_id "LightMeter:TA07-11SURKWA") (at 332.74 157.48 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "b3924773-52c6-4d06-8de9-924e5c2ac1d3") (property "Reference" "DS3" (at 321.31 144.78 0) (effects (font (size 1.143 1.143))))(property "Value" "TA07-11SURKWA" (at 332.74 144.78 0) (effects (font (size 1.143 1.143))))(property "Footprint" "LightMeter:Kingbright_TA07-11SURKWA" (at 332.74 157.48 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/spec/TA07-11SURKWA.pdf" (at 332.74 157.48 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "bb22f9fb-da39-4012-8e7b-bf2b55e173c9"))(pin "3" (uuid "221c7442-ebcc-4197-97d8-cec191b9fd57"))(pin "10" (uuid "1a81eb61-a544-4d1a-98f3-55823b7e05ec"))(pin "7" (uuid "d4f868dc-d72c-4755-b782-5860eacad338"))(pin "8" (uuid "f8ac1386-5c44-402f-934e-fa2cc614d852"))(pin "12" (uuid "6f1a4357-b89d-40e1-b854-7476dcf9ab2f"))(pin "11" (uuid "c2e3046d-4e2f-4d84-8380-99b28c73ae03"))(pin "2" (uuid "670fa97f-cebd-41e0-97ad-17130a03a328"))(pin "9" (uuid "facc9d8d-5132-467a-8be3-6ba6af5b301b"))(pin "4" (uuid "90f8c1da-99a5-4f1a-a867-7125a182a3b1"))(pin "5" (uuid "c7bda229-754a-4274-94b4-81fdc08662de"))(pin "6" (uuid "b323690c-141d-473a-a731-f52f6cb183cd"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "DS3") (unit 1)))))
+  (wire (pts (xy 317.5 149.86) (xy 307.34 149.86)) (stroke (width 0) (type default)) (uuid "5d234e58-efa9-4b67-bbf4-5aa4a3390f21"))
+  (label "AN11" (at 307.34 149.86 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "dead5672-c4ed-44b7-8730-dcfffa325a81"))
+  (symbol (lib_id "Device:R") (at 332.74 185.42 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "3134c4fd-f715-4815-835b-6673429f593b") (property "Reference" "R11" (at 329.565 182.753 90) (effects (font (size 1.143 1.143))))(property "Value" "2.2k" (at 336.169 182.753 90) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 332.74 185.42 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 332.74 185.42 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "195e727d-9fc2-48a2-9977-4c3e41be9e67"))(pin "2" (uuid "2e8705fd-8cf4-4c31-abaf-a27402fdaa9e"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R11") (unit 1)))))
+  (wire (pts (xy 328.93 185.42) (xy 318.77 185.42)) (stroke (width 0) (type default)) (uuid "b9adfe92-7227-4220-a3b6-c746fb6c2f9a"))
+  (label "COL11" (at 318.77 185.42 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "2080627a-b9ef-4a4c-b834-26bedbd34ded"))
+  (wire (pts (xy 336.55 185.42) (xy 340.36 185.42)) (stroke (width 0) (type default)) (uuid "5ebe7862-606c-4617-ac47-7bb77214dc6f"))
+  (label "AN11" (at 340.36 185.42 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "940332b4-31c8-402a-9d90-8675fc5fa16a"))
+  (wire (pts (xy 317.5 152.4) (xy 307.34 152.4)) (stroke (width 0) (type default)) (uuid "0cafca12-26e3-456c-acca-e87ec036ea1e"))
+  (label "AN12" (at 307.34 152.4 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "e805b0fe-86f9-4223-9f29-fefdac569756"))
+  (symbol (lib_id "Device:R") (at 332.74 191.77 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "3365a4d9-0a82-4463-a637-bc8d6249b60d") (property "Reference" "R12" (at 329.565 189.103 90) (effects (font (size 1.143 1.143))))(property "Value" "2.2k" (at 336.169 189.103 90) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 332.74 191.77 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 332.74 191.77 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "c54e19cf-51ec-423d-bc74-047f8bec75ac"))(pin "2" (uuid "8e4dbfdc-ddf1-4cf9-9a06-dc5c731046b3"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R12") (unit 1)))))
+  (wire (pts (xy 328.93 191.77) (xy 318.77 191.77)) (stroke (width 0) (type default)) (uuid "79f4ec90-01b1-4afb-9f7e-6eea983775db"))
+  (label "COL12" (at 318.77 191.77 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "760edbb4-92bd-4420-9900-5de1fef8dc69"))
+  (wire (pts (xy 336.55 191.77) (xy 340.36 191.77)) (stroke (width 0) (type default)) (uuid "db61a976-d8f0-4332-9ccb-addc8098d9c8"))
+  (label "AN12" (at 340.36 191.77 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "2e57ca68-2416-49cf-b3e1-c104fba781b3"))
+  (wire (pts (xy 317.5 154.94) (xy 307.34 154.94)) (stroke (width 0) (type default)) (uuid "4c66e34a-ffa4-4e4e-826a-8c47bb8fc273"))
+  (label "AN13" (at 307.34 154.94 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "be011681-6b3b-41ce-b642-6fad71117aaa"))
+  (symbol (lib_id "Device:R") (at 332.74 198.12 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "71c29fbe-8b85-4f93-915e-149d349b3dde") (property "Reference" "R13" (at 329.565 195.453 90) (effects (font (size 1.143 1.143))))(property "Value" "2.2k" (at 336.169 195.453 90) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 332.74 198.12 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 332.74 198.12 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "9a192659-39a7-4de8-83af-9dbd9eaa072d"))(pin "2" (uuid "4cd8d7f0-4a5d-4981-9e80-22787400e18b"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R13") (unit 1)))))
+  (wire (pts (xy 328.93 198.12) (xy 318.77 198.12)) (stroke (width 0) (type default)) (uuid "6c3e21f2-096c-431c-9e1e-78c32f341413"))
+  (label "COL13" (at 318.77 198.12 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "3b160bd4-067a-4e35-9f03-79c23d53a2a0"))
+  (wire (pts (xy 336.55 198.12) (xy 340.36 198.12)) (stroke (width 0) (type default)) (uuid "b65769af-87ea-4d67-9315-26464d66b12f"))
+  (label "AN13" (at 340.36 198.12 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "08e8d0b5-f844-4891-ba5a-061bef771a73"))
+  (wire (pts (xy 317.5 157.48) (xy 307.34 157.48)) (stroke (width 0) (type default)) (uuid "434f7f72-f89f-4953-a920-987c91c279b8"))
+  (label "AN14" (at 307.34 157.48 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "1bc5a892-c7f7-4adb-bcf6-4d1345f89788"))
+  (symbol (lib_id "Device:R") (at 332.74 204.47 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "ee37bc98-6502-4e0c-b45e-bbec26a32fef") (property "Reference" "R14" (at 329.565 201.803 90) (effects (font (size 1.143 1.143))))(property "Value" "2.2k" (at 336.169 201.803 90) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 332.74 204.47 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 332.74 204.47 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "b354af72-3ef6-4525-82a7-2c22e6983c55"))(pin "2" (uuid "fe17689f-36ad-4903-a90a-91bf346ef744"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R14") (unit 1)))))
+  (wire (pts (xy 328.93 204.47) (xy 318.77 204.47)) (stroke (width 0) (type default)) (uuid "a6332ec7-e7bb-47e4-96dc-22ceef1e186e"))
+  (label "COL14" (at 318.77 204.47 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "074f7eb0-5a81-4082-9d6f-3de49859ff19"))
+  (wire (pts (xy 336.55 204.47) (xy 340.36 204.47)) (stroke (width 0) (type default)) (uuid "b89efb70-56f9-42ef-baaf-22f6f27a9a04"))
+  (label "AN14" (at 340.36 204.47 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "b8aeed72-29db-45b8-9e44-85c4a660d548"))
+  (wire (pts (xy 317.5 160.02) (xy 307.34 160.02)) (stroke (width 0) (type default)) (uuid "b4db31fa-65ad-4471-b1ca-0662dd0a353d"))
+  (label "AN15" (at 307.34 160.02 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "2d497d0e-0fc7-4953-ac37-1cd2cb71fff9"))
+  (symbol (lib_id "Device:R") (at 332.74 210.82 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "50f4fb39-dff8-47fd-a6eb-624a8a92efa0") (property "Reference" "R15" (at 329.565 208.153 90) (effects (font (size 1.143 1.143))))(property "Value" "2.2k" (at 336.169 208.153 90) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 332.74 210.82 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 332.74 210.82 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "64a85053-d161-4bc7-a4f1-11ede6f5de39"))(pin "2" (uuid "b86b2902-1840-488b-915d-2eedce812f51"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R15") (unit 1)))))
+  (wire (pts (xy 328.93 210.82) (xy 318.77 210.82)) (stroke (width 0) (type default)) (uuid "0762e769-e9b3-498b-8fa0-1c9698a6354d"))
+  (label "COL15" (at 318.77 210.82 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "e36d942e-39aa-455a-a344-7c2cd9650f0f"))
+  (wire (pts (xy 336.55 210.82) (xy 340.36 210.82)) (stroke (width 0) (type default)) (uuid "a30cb2f0-4440-426c-9992-29f05064e427"))
+  (label "AN15" (at 340.36 210.82 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "404f6c6a-2ec9-4fbe-9d59-4265c244fabb"))
+  (wire (pts (xy 347.98 149.86) (xy 351.79 149.86)) (stroke (width 0) (type default)) (uuid "75491975-6746-4762-908e-e57143667d1c"))
+  (label "K1" (at 351.79 149.86 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "4977efa6-094b-40a8-bd56-466866a48fef"))
+  (wire (pts (xy 347.98 152.4) (xy 351.79 152.4)) (stroke (width 0) (type default)) (uuid "a8c3c36e-9e8e-453f-8b8c-7c971a083cc5"))
+  (label "K2" (at 351.79 152.4 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "f24d1672-f5f4-4900-91c1-eced7ae04a64"))
+  (wire (pts (xy 347.98 154.94) (xy 351.79 154.94)) (stroke (width 0) (type default)) (uuid "c9cfb065-d203-46b5-a9e6-804f8775deb1"))
+  (label "K3" (at 351.79 154.94 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "0f5ccff8-627c-4219-bc42-c2e52695a03a"))
+  (wire (pts (xy 347.98 157.48) (xy 351.79 157.48)) (stroke (width 0) (type default)) (uuid "52383ba8-7934-4da8-944b-004204e35970"))
+  (label "K4" (at 351.79 157.48 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "dfc788f2-5f8f-4246-ada7-06a21304fad8"))
+  (wire (pts (xy 347.98 160.02) (xy 351.79 160.02)) (stroke (width 0) (type default)) (uuid "22806940-fef7-4883-b112-737d8f59f476"))
+  (label "K5" (at 351.79 160.02 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "80e19dad-90c3-425b-88ff-1797382334b4"))
+  (wire (pts (xy 347.98 162.56) (xy 351.79 162.56)) (stroke (width 0) (type default)) (uuid "d6ea64dc-eda6-445b-a9ba-435fa4d2e9b2"))
+  (label "K6" (at 351.79 162.56 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "a305e892-6c5e-4c5e-b7cb-2a48114337c1"))
+  (wire (pts (xy 347.98 165.1) (xy 351.79 165.1)) (stroke (width 0) (type default)) (uuid "06c89ce8-d7a7-4125-bb61-067ea4a9ffe4"))
+  (label "K7" (at 351.79 165.1 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "a8158b62-f99e-4a10-a4a2-48741ea22376"))
+  (text "RIGHT MODULE" (at 323.85 171.45 0) (effects (font (size 1.08 1.08)) (justify left)) (uuid "be4e72a5-fe78-402d-8222-a4153a843d3b"))
+  (text "SHARED ROW CATHODE DRIVERS  /  ACTIVE HIGH" (at 25.4 217.17 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left)) (uuid "3aa0a9b9-c552-4dcb-a387-dd99609dd01c"))
+  (polyline (pts (xy 25.4 220.98) (xy 394.97 220.98)) (stroke (width 0.254) (type default)) (fill (type none)) (uuid "709afb96-6351-412a-b8fb-6964bd0d5eeb"))
+  (symbol (lib_id "Transistor_FET:Q_NMOS_GSD") (at 41.91 234.95 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "4f635a68-3e05-4807-99d5-6c7c9f438b4d") (property "Reference" "Q1" (at 46.99 228.6 0) (effects (font (size 1.143 1.143))))(property "Value" "DMG1012UW-7" (at 50.8 230.505 0) (effects (font (size 1.143 1.143))))(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70" (at 41.91 234.95 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "https://www.diodes.com/datasheet/download/DMG1012UW.pdf" (at 41.91 234.95 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "d1e98541-210b-450c-909d-0fc29e11ed83"))(pin "2" (uuid "d8375a17-1cd5-43a7-9d83-59238680360a"))(pin "3" (uuid "8bf0debc-13f1-4d92-a622-d6c99904f460"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "Q1") (unit 1)))))
+  (wire (pts (xy 44.45 229.87) (xy 44.45 226.06)) (stroke (width 0) (type default)) (uuid "9730b9dd-2b44-4005-a714-645da7c4040f"))
+  (label "K1" (at 44.45 226.06 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "12285fd0-1e7d-4ee0-a6bf-40f253562f7f"))
+  (wire (pts (xy 44.45 240.03) (xy 44.45 243.84)) (stroke (width 0) (type default)) (uuid "c6c5b6e3-05d0-4ed9-af82-674e4d7b126b"))
+  (label "GND" (at 44.45 243.84 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "14576e86-8b84-42eb-8888-1e90804a2623"))
+  (symbol (lib_id "Device:R") (at 31.75 242.57 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "58f12912-4a4c-4f71-8987-4905b654c09e") (property "Reference" "R16" (at 35.179 241.554 0) (effects (font (size 1.143 1.143))))(property "Value" "1M" (at 35.56 243.713 0) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 31.75 242.57 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 31.75 242.57 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "37d07f1a-fdc7-4c9c-8f86-8650a285531f"))(pin "2" (uuid "70bb98a8-3e8a-4223-866e-0fa572e496b6"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R16") (unit 1)))))
+  (wire (pts (xy 36.83 234.95) (xy 31.75 234.95)) (stroke (width 0) (type default)) (uuid "45b1b280-dff5-411c-b74a-b738d421fb5f"))
+  (wire (pts (xy 31.75 234.95) (xy 31.75 238.76)) (stroke (width 0) (type default)) (uuid "63c6fbad-122d-417f-a1ca-13e9ac7091d7"))
+  (wire (pts (xy 31.75 234.95) (xy 24.13 234.95)) (stroke (width 0) (type default)) (uuid "986fae57-2c79-4aa7-890a-30105b7b03b8"))
+  (label "ROW_EN1" (at 24.13 234.95 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "8209af30-f83b-41c9-9b99-92a70b63a320"))
+  (junction (at 31.75 234.95) (diameter 0) (color 0 0 0 0) (uuid "e6394769-2ff9-486d-9fd2-2356d6ee3b92"))
+  (wire (pts (xy 31.75 246.38) (xy 31.75 250.19)) (stroke (width 0) (type default)) (uuid "5e283182-b7b4-42cb-95ed-22412ee5ce27"))
+  (label "GND" (at 31.75 250.19 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "5b9adc5e-221d-42ac-86cd-0b763590a54d"))
+  (symbol (lib_id "Transistor_FET:Q_NMOS_GSD") (at 93.98 234.95 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "d962ca70-8405-4b15-a72c-0bb3e1b3b5f5") (property "Reference" "Q2" (at 99.06 228.6 0) (effects (font (size 1.143 1.143))))(property "Value" "DMG1012UW-7" (at 102.87 230.505 0) (effects (font (size 1.143 1.143))))(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70" (at 93.98 234.95 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "https://www.diodes.com/datasheet/download/DMG1012UW.pdf" (at 93.98 234.95 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "91bf18ba-19b0-4fb7-9583-c8363f01ab45"))(pin "2" (uuid "b9b616cc-8fe1-465b-86f6-c6caf16e1058"))(pin "3" (uuid "93176091-0433-4291-ad4b-42b864b70b01"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "Q2") (unit 1)))))
+  (wire (pts (xy 96.52 229.87) (xy 96.52 226.06)) (stroke (width 0) (type default)) (uuid "c9b407e4-40b1-4737-aa89-0f6c6abe6396"))
+  (label "K2" (at 96.52 226.06 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "7380072b-0ebf-4204-acfa-aae062b358f2"))
+  (wire (pts (xy 96.52 240.03) (xy 96.52 243.84)) (stroke (width 0) (type default)) (uuid "4da06935-e88e-4b4c-964c-ffc6425aaa19"))
+  (label "GND" (at 96.52 243.84 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "e678f5f9-a460-4ee7-af2a-d6510407230b"))
+  (symbol (lib_id "Device:R") (at 83.82 242.57 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "9f4f6306-707b-45f7-9fde-0fc64c487cb9") (property "Reference" "R17" (at 87.249 241.554 0) (effects (font (size 1.143 1.143))))(property "Value" "1M" (at 87.63 243.713 0) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 83.82 242.57 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 83.82 242.57 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "52b6ba82-1c24-4006-acc1-21761ce44dd8"))(pin "2" (uuid "3187806c-1c33-4a59-bcc4-d7ff06490069"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R17") (unit 1)))))
+  (wire (pts (xy 88.9 234.95) (xy 83.82 234.95)) (stroke (width 0) (type default)) (uuid "d9d0e8a4-81c7-4d98-b84d-a1dabe874c70"))
+  (wire (pts (xy 83.82 234.95) (xy 83.82 238.76)) (stroke (width 0) (type default)) (uuid "af327a49-c319-40a4-83dd-1e601886d912"))
+  (wire (pts (xy 83.82 234.95) (xy 76.2 234.95)) (stroke (width 0) (type default)) (uuid "716c6ffa-29a6-4ac7-83f0-9f7e05f3eec4"))
+  (label "ROW_EN2" (at 76.2 234.95 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "53c44798-40f4-46cf-9219-00755b93fe33"))
+  (junction (at 83.82 234.95) (diameter 0) (color 0 0 0 0) (uuid "b0b0c29f-0857-4d34-b9d3-8f241501fa29"))
+  (wire (pts (xy 83.82 246.38) (xy 83.82 250.19)) (stroke (width 0) (type default)) (uuid "027c58f5-9cf3-4550-bfa5-0c9d2f10f66a"))
+  (label "GND" (at 83.82 250.19 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "e39369d7-ded1-4a4b-b336-e5c9cb5683fe"))
+  (symbol (lib_id "Transistor_FET:Q_NMOS_GSD") (at 146.05 234.95 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "401225c2-491f-4f5a-b266-18cd79cc6624") (property "Reference" "Q3" (at 151.13 228.6 0) (effects (font (size 1.143 1.143))))(property "Value" "DMG1012UW-7" (at 154.94 230.505 0) (effects (font (size 1.143 1.143))))(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70" (at 146.05 234.95 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "https://www.diodes.com/datasheet/download/DMG1012UW.pdf" (at 146.05 234.95 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "8f19578e-0a8e-4c65-a078-ce971ff030e2"))(pin "2" (uuid "e95b47e9-6d58-4558-b147-7238a1b56a04"))(pin "3" (uuid "aa6f08d9-9dd9-464c-8554-673ef5659e4a"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "Q3") (unit 1)))))
+  (wire (pts (xy 148.59 229.87) (xy 148.59 226.06)) (stroke (width 0) (type default)) (uuid "fd62a61d-b545-4fbb-82c9-b461a272c21f"))
+  (label "K3" (at 148.59 226.06 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "ddfda35d-32c5-4965-aa99-035a4a071b3a"))
+  (wire (pts (xy 148.59 240.03) (xy 148.59 243.84)) (stroke (width 0) (type default)) (uuid "0587d420-d7e3-4a4c-b214-3960782d0688"))
+  (label "GND" (at 148.59 243.84 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "3378537c-350b-41a3-b6c0-2797e12d6b05"))
+  (symbol (lib_id "Device:R") (at 135.89 242.57 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "b761b0c5-4b1f-4e98-9f50-c60801d05b33") (property "Reference" "R18" (at 139.319 241.554 0) (effects (font (size 1.143 1.143))))(property "Value" "1M" (at 139.7 243.713 0) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 135.89 242.57 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 135.89 242.57 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "90085e85-1dfc-49cf-a482-8de54ba604c1"))(pin "2" (uuid "7ab5d80a-9779-4f84-929c-21167fee1cd1"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R18") (unit 1)))))
+  (wire (pts (xy 140.97 234.95) (xy 135.89 234.95)) (stroke (width 0) (type default)) (uuid "bdd5ad24-933e-458c-a2ab-902ba5daf763"))
+  (wire (pts (xy 135.89 234.95) (xy 135.89 238.76)) (stroke (width 0) (type default)) (uuid "90ce948a-87a5-4776-b048-dbcfd9dbf018"))
+  (wire (pts (xy 135.89 234.95) (xy 128.27 234.95)) (stroke (width 0) (type default)) (uuid "ff3334a7-f25e-44ab-8aa2-4bbdd6a33b28"))
+  (label "ROW_EN3" (at 128.27 234.95 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "c723711f-711c-417f-8401-dc1cfacf903e"))
+  (junction (at 135.89 234.95) (diameter 0) (color 0 0 0 0) (uuid "b136d1ed-ced1-4a50-b7c0-c18dbbf54c32"))
+  (wire (pts (xy 135.89 246.38) (xy 135.89 250.19)) (stroke (width 0) (type default)) (uuid "12be9904-822f-43d1-b049-04d7735ed329"))
+  (label "GND" (at 135.89 250.19 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "170b15bd-52e9-4f96-b4ce-d948cf9ea195"))
+  (symbol (lib_id "Transistor_FET:Q_NMOS_GSD") (at 198.12 234.95 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "7a315295-8f55-435b-87b8-85d28eccb5ff") (property "Reference" "Q4" (at 203.2 228.6 0) (effects (font (size 1.143 1.143))))(property "Value" "DMG1012UW-7" (at 207.01 230.505 0) (effects (font (size 1.143 1.143))))(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70" (at 198.12 234.95 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "https://www.diodes.com/datasheet/download/DMG1012UW.pdf" (at 198.12 234.95 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "8feb6a06-724d-4a5a-9d2f-944e32d8e036"))(pin "2" (uuid "90bae6d0-3aad-4951-8bb7-e603eab1a81c"))(pin "3" (uuid "3e54aca3-c3a1-4191-b303-87016f2097d1"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "Q4") (unit 1)))))
+  (wire (pts (xy 200.66 229.87) (xy 200.66 226.06)) (stroke (width 0) (type default)) (uuid "1e38e02a-6613-4d7a-a4d3-b83501d3728e"))
+  (label "K4" (at 200.66 226.06 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "94f8baf4-316c-45f3-9f93-1711f12666b4"))
+  (wire (pts (xy 200.66 240.03) (xy 200.66 243.84)) (stroke (width 0) (type default)) (uuid "40be1bf4-54b3-4f76-a174-1329cd64cd9b"))
+  (label "GND" (at 200.66 243.84 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "ecd09f7a-95a7-40bb-8a25-9aef49ddb80a"))
+  (symbol (lib_id "Device:R") (at 187.96 242.57 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "61aeb9eb-efbe-4c29-a3cd-300fec07e567") (property "Reference" "R19" (at 191.389 241.554 0) (effects (font (size 1.143 1.143))))(property "Value" "1M" (at 191.77 243.713 0) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 187.96 242.57 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 187.96 242.57 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "b607eeb9-cf9f-4863-b8e0-6276fa9b78c0"))(pin "2" (uuid "eb45b6c8-deca-4047-8c4a-fadcbc278eda"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R19") (unit 1)))))
+  (wire (pts (xy 193.04 234.95) (xy 187.96 234.95)) (stroke (width 0) (type default)) (uuid "49ff140d-f0f0-4e78-8e84-2648e41581ee"))
+  (wire (pts (xy 187.96 234.95) (xy 187.96 238.76)) (stroke (width 0) (type default)) (uuid "e46e3fbe-9258-4c0a-b0ec-19bf268fb3e9"))
+  (wire (pts (xy 187.96 234.95) (xy 180.34 234.95)) (stroke (width 0) (type default)) (uuid "442199be-3ec5-4d83-8ea3-c7b2d8ed1a1c"))
+  (label "ROW_EN4" (at 180.34 234.95 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "be8e9d17-51ec-4373-8ed2-d67067a50584"))
+  (junction (at 187.96 234.95) (diameter 0) (color 0 0 0 0) (uuid "f5433073-cd57-4991-b02e-76cf107a3405"))
+  (wire (pts (xy 187.96 246.38) (xy 187.96 250.19)) (stroke (width 0) (type default)) (uuid "db5ecd62-3ffd-4585-a885-9bba04e52a5d"))
+  (label "GND" (at 187.96 250.19 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "ebec6efa-91ef-43c7-8ffb-bce4a34220e1"))
+  (symbol (lib_id "Transistor_FET:Q_NMOS_GSD") (at 250.19 234.95 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "5f2aa231-e710-481d-b7fa-6df983253793") (property "Reference" "Q5" (at 255.27 228.6 0) (effects (font (size 1.143 1.143))))(property "Value" "DMG1012UW-7" (at 259.08 230.505 0) (effects (font (size 1.143 1.143))))(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70" (at 250.19 234.95 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "https://www.diodes.com/datasheet/download/DMG1012UW.pdf" (at 250.19 234.95 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "dee25bc8-dceb-4a1b-bff5-53b75bafb9c1"))(pin "2" (uuid "36bd4568-c542-4778-94d8-8525d609a538"))(pin "3" (uuid "e51e4034-de7b-4add-b22b-7f1238bc7276"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "Q5") (unit 1)))))
+  (wire (pts (xy 252.73 229.87) (xy 252.73 226.06)) (stroke (width 0) (type default)) (uuid "32691c91-8a99-4b25-a7c8-fd6b86cf651a"))
+  (label "K5" (at 252.73 226.06 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "15411bd1-ad22-4a83-986d-91af77c366e3"))
+  (wire (pts (xy 252.73 240.03) (xy 252.73 243.84)) (stroke (width 0) (type default)) (uuid "24fd03e0-5bc2-4e3d-b966-2ac304c0b464"))
+  (label "GND" (at 252.73 243.84 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "ef731ee4-7368-4167-96c2-a2d1e78f84d0"))
+  (symbol (lib_id "Device:R") (at 240.03 242.57 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "841298c0-a5ba-47b6-83f1-0f79f814490d") (property "Reference" "R20" (at 243.459 241.554 0) (effects (font (size 1.143 1.143))))(property "Value" "1M" (at 243.84 243.713 0) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 240.03 242.57 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 240.03 242.57 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "ad22c1b3-98c5-4cb2-9caf-4074f29bae08"))(pin "2" (uuid "4793665e-5f83-4f43-819f-71a8ac8f1b69"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R20") (unit 1)))))
+  (wire (pts (xy 245.11 234.95) (xy 240.03 234.95)) (stroke (width 0) (type default)) (uuid "76d4d36d-6c32-4a68-bf5b-c93e821beb68"))
+  (wire (pts (xy 240.03 234.95) (xy 240.03 238.76)) (stroke (width 0) (type default)) (uuid "2dea198f-0576-44b9-aaa9-11d301adf3a7"))
+  (wire (pts (xy 240.03 234.95) (xy 232.41 234.95)) (stroke (width 0) (type default)) (uuid "e2aa107a-f3d6-4dee-9259-03ca9bd421c3"))
+  (label "ROW_EN5" (at 232.41 234.95 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "d6e1ca2f-b885-4764-a855-a62486331b7a"))
+  (junction (at 240.03 234.95) (diameter 0) (color 0 0 0 0) (uuid "e7f11af4-c694-4aa8-a36c-46f3df9ad228"))
+  (wire (pts (xy 240.03 246.38) (xy 240.03 250.19)) (stroke (width 0) (type default)) (uuid "d54cb3ad-88ae-4d81-a727-0a8600d25cfb"))
+  (label "GND" (at 240.03 250.19 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "606b7a8f-0fe1-4cb7-ac45-b96df390e23a"))
+  (symbol (lib_id "Transistor_FET:Q_NMOS_GSD") (at 302.26 234.95 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "775bc09b-84c9-4839-aabc-ba5d7a94db79") (property "Reference" "Q6" (at 307.34 228.6 0) (effects (font (size 1.143 1.143))))(property "Value" "DMG1012UW-7" (at 311.15 230.505 0) (effects (font (size 1.143 1.143))))(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70" (at 302.26 234.95 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "https://www.diodes.com/datasheet/download/DMG1012UW.pdf" (at 302.26 234.95 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "b80cf476-ff11-47a1-a2e8-a963ce81eaaf"))(pin "2" (uuid "6b71e004-a89a-49d1-afb7-20a82dbde0b5"))(pin "3" (uuid "c5aeef86-8780-4fd7-89f1-8a40bd218656"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "Q6") (unit 1)))))
+  (wire (pts (xy 304.8 229.87) (xy 304.8 226.06)) (stroke (width 0) (type default)) (uuid "45a9125e-7dea-4577-9dbc-7c2f511d75ea"))
+  (label "K6" (at 304.8 226.06 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "3707174e-783c-49a2-901e-f80f671beb35"))
+  (wire (pts (xy 304.8 240.03) (xy 304.8 243.84)) (stroke (width 0) (type default)) (uuid "88501822-9231-453a-a135-e7549d47fdce"))
+  (label "GND" (at 304.8 243.84 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "126ccd1d-fa40-433d-8079-58735c033c06"))
+  (symbol (lib_id "Device:R") (at 292.1 242.57 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "ec6954e7-27dc-4424-91f1-db4a3e4cd2bd") (property "Reference" "R21" (at 295.529 241.554 0) (effects (font (size 1.143 1.143))))(property "Value" "1M" (at 295.91 243.713 0) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 292.1 242.57 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 292.1 242.57 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "f8b4855d-e830-4311-b805-a13e6dad0ef0"))(pin "2" (uuid "4c5536c0-490d-4b6d-a15d-e86b18a2fec5"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R21") (unit 1)))))
+  (wire (pts (xy 297.18 234.95) (xy 292.1 234.95)) (stroke (width 0) (type default)) (uuid "897e2f74-cfe2-4034-b264-318196a20a7c"))
+  (wire (pts (xy 292.1 234.95) (xy 292.1 238.76)) (stroke (width 0) (type default)) (uuid "3f98f0ce-6dac-4163-8e84-bdb1e2ca41ce"))
+  (wire (pts (xy 292.1 234.95) (xy 284.48 234.95)) (stroke (width 0) (type default)) (uuid "4c1739f9-5d77-436e-adf3-d43ec311ca55"))
+  (label "ROW_EN6" (at 284.48 234.95 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "69c2e574-c3ec-4d12-96f8-1017c580ad6b"))
+  (junction (at 292.1 234.95) (diameter 0) (color 0 0 0 0) (uuid "ae932c5e-159b-4583-99d9-3e834210437d"))
+  (wire (pts (xy 292.1 246.38) (xy 292.1 250.19)) (stroke (width 0) (type default)) (uuid "a3f4ad3c-20f6-4d70-9e9e-976a0ea7faad"))
+  (label "GND" (at 292.1 250.19 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "05719668-e9c0-4ff4-8e87-1963db6dd724"))
+  (symbol (lib_id "Transistor_FET:Q_NMOS_GSD") (at 354.33 234.95 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "79226c8d-0f8b-404d-8744-5855446a55e0") (property "Reference" "Q7" (at 359.41 228.6 0) (effects (font (size 1.143 1.143))))(property "Value" "DMG1012UW-7" (at 363.22 230.505 0) (effects (font (size 1.143 1.143))))(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70" (at 354.33 234.95 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "https://www.diodes.com/datasheet/download/DMG1012UW.pdf" (at 354.33 234.95 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "7d46b1e5-5831-4bc5-81df-d9020cd56fc2"))(pin "2" (uuid "90fd95bf-f63e-49cd-9eaa-14d4e9207565"))(pin "3" (uuid "b50465be-7c7e-4498-9c2e-90bca0c7edee"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "Q7") (unit 1)))))
+  (wire (pts (xy 356.87 229.87) (xy 356.87 226.06)) (stroke (width 0) (type default)) (uuid "58c372a4-dccd-47cd-b938-24e03e85a9f0"))
+  (label "K7" (at 356.87 226.06 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "1d544870-a1b9-455e-80d0-31b8bca76dc2"))
+  (wire (pts (xy 356.87 240.03) (xy 356.87 243.84)) (stroke (width 0) (type default)) (uuid "b417dd9f-c301-4022-a009-e74cf70ee752"))
+  (label "GND" (at 356.87 243.84 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "073e4340-dcde-4ee3-aa9a-e472d1acca63"))
+  (symbol (lib_id "Device:R") (at 344.17 242.57 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "6c106ce1-ca35-4626-b57b-dba7a3d8d9b0") (property "Reference" "R22" (at 347.599 241.554 0) (effects (font (size 1.143 1.143))))(property "Value" "1M" (at 347.98 243.713 0) (effects (font (size 1.143 1.143))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 344.17 242.57 0) (effects (font (size 1.143 1.143)) (hide yes)))(property "Datasheet" "" (at 344.17 242.57 0) (effects (font (size 1.143 1.143)) (hide yes)))(pin "1" (uuid "a1cc9784-7ec5-424f-82ff-41942bc63b3d"))(pin "2" (uuid "1831d00c-cbec-485a-b114-6af03b52c105"))(instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R22") (unit 1)))))
+  (wire (pts (xy 349.25 234.95) (xy 344.17 234.95)) (stroke (width 0) (type default)) (uuid "a882385a-4464-4631-a231-30f9d8c789dd"))
+  (wire (pts (xy 344.17 234.95) (xy 344.17 238.76)) (stroke (width 0) (type default)) (uuid "c119615b-1174-40a2-9a89-5d0a0a6e553f"))
+  (wire (pts (xy 344.17 234.95) (xy 336.55 234.95)) (stroke (width 0) (type default)) (uuid "65cf4b90-e0f1-4eca-9578-3e1a92be8eab"))
+  (label "ROW_EN7" (at 336.55 234.95 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "b14d0d22-e2d9-433a-b94a-02979ad29750"))
+  (junction (at 344.17 234.95) (diameter 0) (color 0 0 0 0) (uuid "2fb42b0e-3eb0-4819-bb66-aad9b430fb52"))
+  (wire (pts (xy 344.17 246.38) (xy 344.17 250.19)) (stroke (width 0) (type default)) (uuid "bcedb29e-6e76-4475-b802-c71941a45bea"))
+  (label "GND" (at 344.17 250.19 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "c7c3baa7-ec7e-4501-80cf-6b7e746e2bb3"))
+  (text "Blank all rows before updating columns. Measure with all rows off." (at 25.4 273.05 0) (effects (font (size 1.1 1.1)) (justify left)) (uuid "adfde9cd-f78c-4a9e-ad38-588341d1d26d"))
+(text "Main PCB and rear carrier share two M1.6 clearance holes." (at 25.4 278.13 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "9145772d-66cd-42ac-8312-dfba6829a0bd"))
+(symbol (lib_id "Mechanical:MountingHole") (at 162.56 273.05 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "52ba8020-9121-4c75-8910-6cefe9f4e44a") (property "Reference" "H1" (at 162.56 267.97 0) (effects (font (size 1.27 1.27)) ))(property "Value" "M1.6 clearance" (at 162.56 270.51 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "LightMeter:MountingHole_1.8mm_M1.6" (at 162.56 273.05 0) (effects (font (size 1.27 1.27)) (hide yes)))  (instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "H1") (unit 1)))))
+(symbol (lib_id "Mechanical:MountingHole") (at 185.42 273.05 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "10214b0a-5f12-4396-a2e5-0a2436886c15") (property "Reference" "H2" (at 185.42 267.97 0) (effects (font (size 1.27 1.27)) ))(property "Value" "M1.6 clearance" (at 185.42 270.51 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "LightMeter:MountingHole_1.8mm_M1.6" (at 185.42 273.05 0) (effects (font (size 1.27 1.27)) (hide yes)))  (instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "H2") (unit 1)))))
+  (sheet_instances (path "/" (page "1")))
+
+  (symbol (lib_id "LightMeter:ICSP_01x06") (at 63.5000 125.7300 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "b67e3cd4-2357-43f2-8ac8-ea13d8a425fc") (property "Reference" "J1" (at 63.5000 113.0300 0) (effects (font (size 1.143 1.143)))) (property "Value" "ICSP" (at 63.5000 115.5700 0) (effects (font (size 1.143 1.143)))) (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical" (at 63.5000 125.7300 0) (effects (font (size 1.143 1.143)) (hide yes))) (property "Datasheet" "" (at 63.5000 125.7300 0) (effects (font (size 1.143 1.143)) (hide yes))) (pin "1" (uuid "a5b8650e-c92e-4a5f-960e-7ba78d4be39a")) (pin "2" (uuid "26efcbe4-4a3b-48d0-a68f-8618f11a84d0")) (pin "3" (uuid "f18b23b1-1e40-4535-aa0f-bc0c8f28a102")) (pin "4" (uuid "8e1b2c22-2fd0-4355-8cc2-49d883fe612b")) (pin "5" (uuid "9cab7999-38fd-4dc7-86f1-18d06973577c")) (pin "6" (uuid "dadb02ca-8430-427b-a8cc-fff2e66b27be")) (instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "J1") (unit 1)))))
+  (wire (pts (xy 50.8000 119.3800) (xy 33.0200 119.3800)) (stroke (width 0) (type default)) (uuid "efd22fe4-4658-465d-811e-032e69f954ce"))
+  (label "MCLR_VPP" (at 33.0200 119.3800 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "e0c77141-e39b-4220-9232-72ee172ee84c"))
+  (wire (pts (xy 50.8000 121.9200) (xy 33.0200 121.9200)) (stroke (width 0) (type default)) (uuid "7834e5c5-ab96-49aa-ad27-6d1c1bcb4144"))
+  (label "VBAT" (at 33.0200 121.9200 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "5c3810f9-6aea-4306-a374-41277b27216b"))
+  (wire (pts (xy 50.8000 124.4600) (xy 33.0200 124.4600)) (stroke (width 0) (type default)) (uuid "ab189a64-6ee7-4bca-9782-bd4c962a9263"))
+  (label "GND" (at 33.0200 124.4600 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "795bb019-5acd-4397-9556-3aee71ec6345"))
+  (wire (pts (xy 50.8000 127.0000) (xy 33.0200 127.0000)) (stroke (width 0) (type default)) (uuid "df397a10-6080-4dca-a7e9-69d8b45aefe7"))
+  (label "ICSPDAT" (at 33.0200 127.0000 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "d9d426ad-e791-4e3a-a5f7-763ed5dfab0d"))
+  (wire (pts (xy 50.8000 129.5400) (xy 33.0200 129.5400)) (stroke (width 0) (type default)) (uuid "d4e45f27-3087-4e44-9e52-2257fef36ddc"))
+  (label "ICSPCLK" (at 33.0200 129.5400 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "846556fd-5b04-4044-9eaa-dd1c320aa8fe"))
+  (no_connect (at 50.8000 132.0800) (uuid "d2cc36ad-e47b-4880-8af7-b2797e4d8034"))
+  (symbol (lib_id "Device:R") (at 104.1400 120.6500 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "2d1aecd7-f128-41ce-b17c-36c5077f06f7") (property "Reference" "R27" (at 104.1400 115.5700 0) (effects (font (size 1.143 1.143)))) (property "Value" "10k" (at 104.1400 118.1100 0) (effects (font (size 1.143 1.143)))) (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 104.1400 120.6500 0) (effects (font (size 1.143 1.143)) (hide yes))) (property "Datasheet" "" (at 104.1400 120.6500 0) (effects (font (size 1.143 1.143)) (hide yes))) (pin "1" (uuid "1bfb3df9-4ac2-413f-9f70-e9225cc7f4ed")) (pin "2" (uuid "79a04656-b70e-4e53-875b-0caa2a4b69be")) (instances (project "LightMeter" (path "/6ad9b182-6e15-46e1-9ee1-057ac75748ce" (reference "R27") (unit 1)))))
+  (wire (pts (xy 100.3300 120.6500) (xy 85.0900 120.6500)) (stroke (width 0) (type default)) (uuid "408557cc-dfb1-4405-a18c-d7f52b61c2c4"))
+  (label "MCLR_VPP" (at 85.0900 120.6500 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "52a25c56-f541-420e-9b73-c37167ad3f04"))
+  (wire (pts (xy 107.9500 120.6500) (xy 115.5700 120.6500)) (stroke (width 0) (type default)) (uuid "8b47ed4a-7b30-4e5f-8ef8-2ddfa2c26a88"))
+  (label "VBAT" (at 115.5700 120.6500 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "6dd3b862-ae24-442c-b853-2f6835b17316"))
+)

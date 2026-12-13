@@ -1,0 +1,4 @@
+interface:
+  display_name: "KiCad 原理图与 PCB 设计"
+  short_description: "通用 KiCad 设计与改板流程，涵盖工具调用、ERC/DRC、物理约束及可靠保存"
+  default_prompt: "使用 $kicad-efi-pcb 检查或修改当前原理图与 PCB，先读取实际工程约束，再完成工具验证和物理核对。"

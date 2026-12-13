@@ -1,0 +1,191 @@
+{
+  "meta": {
+    "filename": "DisplayAdapter.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "meta": {
+        "version": 2
+      },
+      "rules": {
+        "min_clearance": 0.22,
+        "min_copper_edge_clearance": 0.25,
+        "min_hole_clearance": 0.2,
+        "min_hole_to_hole": 0.25,
+        "min_through_hole_diameter": 0.2,
+        "min_track_width": 0.15,
+        "min_via_annular_width": 0.075,
+        "min_via_diameter": 0.4,
+        "min_microvia_diameter": 0.25,
+        "min_microvia_drill": 0.1
+      },
+      "drc_exclusions": [
+        [
+          "pth_inside_courtyard|101310000|58650000|98c3926f-f286-46ab-94aa-d242a7e6f354|b1c18687-9380-48ee-8b31-5fb889b0ff64",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|101310000|61190000|4a1a499f-185a-409d-b2e9-5cbf71e82a55|b1c18687-9380-48ee-8b31-5fb889b0ff64",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|101310000|63730000|c193f559-4c65-494e-815f-c863fb983233|b1c18687-9380-48ee-8b31-5fb889b0ff64",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|101310000|66270000|17ab7eaa-5a4e-4796-9278-7c19dbbef74a|b1c18687-9380-48ee-8b31-5fb889b0ff64",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|101310000|68810000|00592a68-47d8-4ca4-bbe4-4daae2b23b58|b1c18687-9380-48ee-8b31-5fb889b0ff64",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|101310000|71350000|f09382c2-8b9d-4309-9a29-720dbdcd1513|b1c18687-9380-48ee-8b31-5fb889b0ff64",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|106790000|58650000|1d59248f-147c-499b-87bb-c35b670b6cff|6e348024-2ff6-4748-afbf-5af3551dead0",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|106790000|61190000|45ca4152-2b26-4483-a064-9a2338e70585|6e348024-2ff6-4748-afbf-5af3551dead0",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|106790000|63730000|38f3203a-1bea-415f-9d46-58a76ce23245|6e348024-2ff6-4748-afbf-5af3551dead0",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|106790000|66270000|03507287-951a-46a8-8cdf-4d4f5f409fb9|6e348024-2ff6-4748-afbf-5af3551dead0",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|106790000|68810000|d9e99bb8-fc17-4393-9805-2d945f775bc9|6e348024-2ff6-4748-afbf-5af3551dead0",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|106790000|71350000|fc92aed1-4792-47f2-a63b-3d0a2fd4268a|6e348024-2ff6-4748-afbf-5af3551dead0",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|114410000|58650000|cd3f8638-3628-4ea1-9258-029b19672e55|6bbf9413-639c-4ded-adaa-5b2ea2f51287",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|114410000|61190000|39402355-d55d-4a13-b663-9d6d7898d804|6bbf9413-639c-4ded-adaa-5b2ea2f51287",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|114410000|63730000|e29c7211-49af-41e1-b4e7-6ea37ab618a0|6bbf9413-639c-4ded-adaa-5b2ea2f51287",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|114410000|66270000|ff9029c1-d0f2-45a2-90d9-588dd5c07e06|6bbf9413-639c-4ded-adaa-5b2ea2f51287",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|114410000|68810000|c953e2ff-97cd-4a63-953f-da3234204fa5|6bbf9413-639c-4ded-adaa-5b2ea2f51287",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|114410000|71350000|caf77a7c-e85c-408c-b005-f32cd77beac8|6bbf9413-639c-4ded-adaa-5b2ea2f51287",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|80590000|58650000|1218cdf9-f16b-46af-8109-1c2c008f89aa|19eee2bf-cbb6-4a4b-adc2-244656535cfc",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|80590000|61190000|aa4c2960-f37d-4193-acec-644d030836b3|19eee2bf-cbb6-4a4b-adc2-244656535cfc",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|80590000|63730000|7f9993f2-20e3-4cb4-b6c7-144bd0a0f670|19eee2bf-cbb6-4a4b-adc2-244656535cfc",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|80590000|66270000|0b0d16dd-3d60-4a40-9dc9-70f091584884|19eee2bf-cbb6-4a4b-adc2-244656535cfc",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|80590000|68810000|36d163f5-bcb6-421b-ac0a-600ba55a18cf|19eee2bf-cbb6-4a4b-adc2-244656535cfc",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|80590000|71350000|7e4e36d3-00b7-4f9c-80db-d3cf357558bb|19eee2bf-cbb6-4a4b-adc2-244656535cfc",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|88210000|58650000|b5473131-2668-4fff-aeab-132394d4c1a9|03fcabdb-1e9f-49d5-93f3-dba8c74d0a2d",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|88210000|61190000|3ed39d9c-f5fa-444c-b0bb-cba6f729ce97|03fcabdb-1e9f-49d5-93f3-dba8c74d0a2d",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|88210000|63730000|c9b6e2de-fa46-4654-ba0b-17bca1c836d7|03fcabdb-1e9f-49d5-93f3-dba8c74d0a2d",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|88210000|66270000|b818ccc7-b258-48cc-a82e-b7b096e2ed44|03fcabdb-1e9f-49d5-93f3-dba8c74d0a2d",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|88210000|68810000|b26a0b33-a160-4d3b-8815-aaada8abef79|03fcabdb-1e9f-49d5-93f3-dba8c74d0a2d",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|88210000|71350000|385f307b-8f79-475e-88bc-d8dd02a0a9a5|03fcabdb-1e9f-49d5-93f3-dba8c74d0a2d",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|93690000|58650000|e615d7a7-3666-45cc-8f24-31641fccba02|49e72c50-7b45-4027-a192-a58bd71c5d5a",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|93690000|61190000|3493d0db-aee9-47cc-ab15-7667ab190f93|49e72c50-7b45-4027-a192-a58bd71c5d5a",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|93690000|63730000|25e95cb2-0784-4581-815d-891174b4ee76|49e72c50-7b45-4027-a192-a58bd71c5d5a",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|93690000|66270000|6ea0f624-6fbc-46f4-9959-e388975ad1c7|49e72c50-7b45-4027-a192-a58bd71c5d5a",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|93690000|68810000|7fbe1d32-4b9a-4d68-8793-c919f80ae7dc|49e72c50-7b45-4027-a192-a58bd71c5d5a",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ],
+        [
+          "pth_inside_courtyard|93690000|71350000|01c16891-bcdb-4f60-9954-d95d8476300b|49e72c50-7b45-4027-a192-a58bd71c5d5a",
+          "Intended overlap: recess and solder the front LED lead flush with B.Cu before hand-soldering the mating socket."
+        ]
+      ]
+    }
+  },
+  "net_settings": {
+    "meta": {
+      "version": 4
+    },
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.22,
+        "track_width": 0.3,
+        "via_diameter": 0.55,
+        "via_drill": 0.25,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "pcb_color": "rgba(0, 0, 0, 0)",
+        "schematic_color": "rgba(0, 0, 0, 0)",
+        "priority": 2147483647
+      }
+    ],
+    "netclass_patterns": []
+  }
+}
