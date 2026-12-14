@@ -41,8 +41,13 @@
 #define OPT_INTERRUPT     0x0bu
 #define OPT_FLAGS         0x0cu
 #define OPT_DEVICE_ID     0x11u
-#define OPT_ONE_SHOT      0x3190u  // Auto-range, 25 ms, forced auto-range one-shot.
-#define OPT_POWER_DOWN    0x3180u
+// 50 ms spans five 100 Hz or six 120 Hz cycles nominally (TI Table 8-6).
+#define OPT_POWER_DOWN    0x31c0u
+#define OPT_ONE_SHOT      (OPT_POWER_DOWN | 0x10u)
+#define CONVERSION_MS     50u
+#define READY_TIMEOUT_MS  120u
+#define HOLD_KEY_MS       600u
+#define AIM_DELAY_MS      600u
 #define SAMPLE_PERIOD_MS  600u
 #define INACTIVITY_MS     30000u
 #define SETTINGS_MS       1000u
@@ -71,7 +76,18 @@ static volatile int8_t ap_steps, iso_steps;
 static volatile bool off_pressed;
 static uint8_t scan_row, ap_previous, iso_previous, key_count;
 static int8_t ap_edges, iso_edges;
-static bool key_down;
+static volatile bool key_down;
+static bool held;
+
+#ifdef METER_DIAGNOSTICS
+// Watch in MPLAB. Commit sequence last, break after the assignment in run_meter.
+// status is a Reading. Only LIGHT_OK has usable codes. Bytes are in wire order.
+volatile struct {
+    uint8_t raw[4], flags, status;
+    uint16_t aperture10, iso, elapsed_ms, sequence;
+    uint32_t codes;
+} meter_sample;
+#endif
 static uint8_t ap_index = 15u, iso_index = 6u;  // f/5.6 and ISO 100.
 
 static bool key_pressed(void)
@@ -118,12 +134,8 @@ void LightMeter_Tick(void)
 
     int8_t ap = (int8_t)(AP_DIRECTION * quadrature_step(aperture_ab(), &ap_previous, &ap_edges));
     int8_t iso = (int8_t)(ISO_DIRECTION * quadrature_step(iso_ab(), &iso_previous, &iso_edges));
-    if (ap_steps > -127 && ap_steps < 127) {
-        ap_steps += ap;
-    }
-    if (iso_steps > -127 && iso_steps < 127) {
-        iso_steps += iso;
-    }
+    ap_steps = add_step(ap_steps, ap);
+    iso_steps = add_step(iso_steps, iso);
     if (key_pressed()) {
         if (key_count < KEY_DEBOUNCE_MS) {
             ++key_count;
@@ -192,6 +204,9 @@ static void show(const char *text, bool mark_iso)
     }
     if (mark_iso) {
         dots[0] = 0x01c0u;
+    }
+    if (held) {
+        dots[6] = 0x01c0u;  // Underline distinguishes a locked reading from live.
     }
     Row next[7];
     for (uint8_t y = 0; y < 7u; ++y) {
@@ -277,16 +292,24 @@ static void dark_display(void)
 
 static bool bus_transfer(uint8_t *tx, uint8_t tx_size, uint8_t *rx, uint8_t rx_size)
 {
+    // BFRE need not be set yet immediately after enabling the peripheral.
+    uint16_t start = millis();
+    while (I2C1_IsBusy() && elapsed(start) < 8u) {
+        idle_cpu();
+    }
+    INTCON0bits.GIE = 0;  // Publish buffer pointers and lengths together.
     bool started = rx_size == 0u ? I2C1_Write(OPT_ADDRESS, tx, tx_size)
                                  : I2C1_WriteRead(OPT_ADDRESS, tx, tx_size, rx, rx_size);
-    uint16_t start = millis();
+    INTCON0bits.GIE = 1;
+    start = millis();
     while (started && I2C1_IsBusy() && elapsed(start) < 8u) {
         idle_cpu();
     }
+    INTCON0bits.GIE = 0;
     if (started && !I2C1_IsBusy() && I2C1_ErrorGet() == I2C_ERROR_NONE) {
+        INTCON0bits.GIE = 1;
         return true;
     }
-    INTCON0bits.GIE = 0;
     I2C1_Deinitialize();
     I2C1_Initialize();
     INTCON0bits.GIE = 1;
@@ -308,29 +331,52 @@ static bool sensor_init(void)
 {
     uint8_t id[2];
     return opt_read(OPT_DEVICE_ID, id, sizeof(id)) && id[0] == 0x01u && id[1] == 0x21u
+        && opt_write(OPT_CONTROL, OPT_POWER_DOWN)
         && opt_write(OPT_INTERRUPT, 0x8011u);  // Burst reads, INT stays an output.
 }
 
 static Reading measure(uint32_t *codes)
 {
-    uint8_t result[4];
+    static uint8_t last_counter = 0xffu;
+    uint8_t result[4] = {0};
     if (!opt_read(OPT_FLAGS, result, 2) || !opt_write(OPT_CONTROL, OPT_ONE_SHOT)) {
         return LIGHT_ERROR;
     }
     uint16_t start = millis();
-    while (elapsed(start) < 25u && !off_pressed) {
+    while (elapsed(start) < CONVERSION_MS && !off_pressed) {
         idle_cpu();
     }
-    while (elapsed(start) < 60u && !off_pressed) {
+    while (elapsed(start) < READY_TIMEOUT_MS && !off_pressed) {
         if (!opt_read(OPT_FLAGS, result, 2)) {
             return LIGHT_ERROR;
         }
+        // The upper 12 bits of 0Ch are reserved zero. Reject a floating bus.
+        if (result[0] != 0u || (result[1] & 0xf0u) != 0u) {
+            return LIGHT_ERROR;
+        }
+#ifdef METER_DIAGNOSTICS
+        meter_sample.flags = result[1];
+#endif
         if (result[1] & 0x04u) {
             if (result[1] & 0x08u) {
+                last_counter = 0xffu;
                 return LIGHT_OVER;
             }
-            return opt_read(OPT_RESULT, result, sizeof(result)) && decode_opt4001(result, codes)
-                 ? LIGHT_OK : LIGHT_ERROR;
+            if (!opt_read(OPT_RESULT, result, sizeof(result))) {
+                return LIGHT_ERROR;
+            }
+#ifdef METER_DIAGNOSTICS
+            for (uint8_t i = 0; i < 4u; ++i) {
+                meter_sample.raw[i] = result[i];
+            }
+#endif
+            uint8_t counter = result[3] >> 4;
+            // TI 8.3.3.1. A valid checksum alone cannot reject a replayed frame.
+            if (counter == last_counter || !decode_opt4001(result, codes)) {
+                return LIGHT_ERROR;
+            }
+            last_counter = counter;
+            return LIGHT_OK;
         }
         idle_cpu();
     }
@@ -410,8 +456,29 @@ static void run_meter(void)
     uint16_t last_action = millis();
     uint16_t page_start = last_action;
     uint16_t last_sample = (uint16_t)(last_action - SAMPLE_PERIOD_MS);
+    held = false;
     show_page(page, reading, codes);
     display_blank = false;
+    // Sensor and display face the same way. A long wake press requests one
+    // delayed reading after release. A short wake retains continuous sampling.
+    while (key_down && elapsed(last_action) < HOLD_KEY_MS) {
+        idle_cpu();
+    }
+    bool lock_requested = key_down;
+    if (lock_requested) {
+        show("---", false);
+        while (key_down && elapsed(last_action) < INACTIVITY_MS) {
+            idle_cpu();
+        }
+        if (key_down) {
+            dark_display();
+            return;
+        }
+        last_action = page_start = millis();
+        while (!off_pressed && elapsed(last_action) < AIM_DELAY_MS) {
+            idle_cpu();
+        }
+    }
     for (;;) {
         INTCON0bits.GIE = 0;
         int8_t ap = ap_steps, iso = iso_steps;
@@ -430,9 +497,16 @@ static void run_meter(void)
             page = PAGE_SHUTTER;
             show_page(page, reading, codes);
         }
-        if (elapsed(last_sample) >= SAMPLE_PERIOD_MS) {
+        if (!held && elapsed(last_sample) >= SAMPLE_PERIOD_MS) {
             last_sample = millis();
             dark_display();
+            codes = 0;
+#ifdef METER_DIAGNOSTICS
+            meter_sample.flags = 0;
+            for (uint8_t i = 0; i < 4u; ++i) {
+                meter_sample.raw[i] = 0;
+            }
+#endif
             if (!sensor_known) {
                 sensor_known = sensor_init();
             }
@@ -440,10 +514,22 @@ static void run_meter(void)
             if (reading == LIGHT_ERROR) {
                 sensor_known = false;
             }
+            if (lock_requested) {
+                held = true; // Also latch ERR/HI. Never silently sample a different scene.
+                page = PAGE_SHUTTER;
+            }
             if (page == PAGE_SHUTTER) {
                 show_page(page, reading, codes);
             }
             display_blank = false;
+#ifdef METER_DIAGNOSTICS
+            meter_sample.aperture10 = apertures10[ap_index];
+            meter_sample.iso = isos[iso_index];
+            meter_sample.codes = codes;
+            meter_sample.elapsed_ms = elapsed(last_sample);
+            meter_sample.status = (uint8_t)reading;
+            ++meter_sample.sequence;
+#endif
         }
         idle_cpu();
     }
@@ -459,7 +545,7 @@ int main(void)
     rows_off();
     LATB = LATD = LATE = LATF = 0;
     ANSELA = 0xc0u;
-    ANSELB = 0x08u;
+    ANSELB = 0xc8u;        // Disable floating digital inputs on ICSP when unplugged.
     ANSELC = 0x23u;
     ANSELD = 0x0fu;
     ANSELE = 0x04u;

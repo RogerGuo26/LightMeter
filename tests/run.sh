@@ -11,3 +11,7 @@ for gain in 1.0f 2.0f; do
     compile -DLIGHT_CAL_GAIN="$gain" tests/test_meter.c -o "$tmp/meter"
     "$tmp/meter"
 done
+for source in tests/test_control.c tests/test_i2c.c; do
+    compile -Itests/fake "$source" -o "$tmp/control"
+    "$tmp/control"
+done
