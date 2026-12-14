@@ -1,11 +1,20 @@
 #ifndef LIGHTMETER_METER_H
 #define LIGHTMETER_METER_H
 
+#include <float.h>
 #include <stdbool.h>
 #include <stdint.h>
 
-// For a 1 EV increase in inferred scene brightness use 2.0f.
+// DTS, TI SBOS993A eq. 6. A direct-ray estimate for the assembled window,
+// not a calibration. A measured +1 EV brightness correction doubles gain.
+#define DTS_LUX_PER_CODE 0.0004375f
+#define REFLECTED_K 12.5f
+#define WINDOW_SR 0.08176f
+#ifndef LIGHT_CAL_GAIN
 #define LIGHT_CAL_GAIN 1.0f
+#endif
+#define OPT_MAX_CODES (0xfffffUL << 8)
+#define MIN_USABLE_CODES 160u // Provisional 0.070 lx floor at 50 ms, see protocol.
 
 typedef struct {
     uint32_t usec;
@@ -30,6 +39,9 @@ static inline uint8_t parity(uint32_t value)
 
 static inline bool decode_opt4001(const uint8_t data[4], uint32_t *codes)
 {
+    if (!data || !codes) {
+        return false;
+    }
     uint32_t word = ((uint32_t)data[0] << 24) | ((uint32_t)data[1] << 16)
                   | ((uint32_t)data[2] << 8) | data[3];
     uint8_t exponent = (uint8_t)(data[0] >> 4);
@@ -44,13 +56,22 @@ static inline bool decode_opt4001(const uint8_t data[4], uint32_t *codes)
     return true;
 }
 
-static inline const char *choose_shutter(uint32_t codes, uint16_t aperture10, uint16_t iso)
+// t = K*N^2/(S*L), where L is inferred from sensor-plane illuminance.
+// Caller handles dark samples separately. Zero means invalid input here.
+static inline float exposure_us(uint32_t codes, uint16_t aperture10, uint16_t iso)
 {
-    if (codes == 0u) {
-        return "LO";
+    if (!codes || codes > OPT_MAX_CODES || !aperture10 || !iso || !(LIGHT_CAL_GAIN > 0.0f)) {
+        return 0.0f;
     }
-    float lux = (float)codes * 0.0004375f;
-    float usec = 2500000.0f * aperture10 * aperture10 / (lux * iso * LIGHT_CAL_GAIN);
+    return (10000.0f * REFLECTED_K * WINDOW_SR) * aperture10 * aperture10
+         / ((float)codes * DTS_LUX_PER_CODE * iso * LIGHT_CAL_GAIN);
+}
+
+static inline const char *shutter_label(float usec)
+{
+    if (!(usec > 0.0f && usec <= FLT_MAX)) {
+        return "ERR";
+    }
     uint8_t last = (uint8_t)(sizeof(shutters) / sizeof(shutters[0]) - 1u);
     if (usec < (float)shutters[0].usec) {
         return "HI";
@@ -68,13 +89,30 @@ static inline const char *choose_shutter(uint32_t codes, uint16_t aperture10, ui
     return shutters[last].label;
 }
 
+static inline const char *choose_shutter(uint32_t codes, uint16_t aperture10, uint16_t iso)
+{
+    if (!aperture10 || !iso) {
+        return "ERR";
+    }
+    return codes < MIN_USABLE_CODES ? "LO" : shutter_label(exposure_us(codes, aperture10, iso));
+}
+
+// Omit the increment at a limit, but always allow movement back from it.
+static inline int8_t add_step(int8_t count, int8_t step)
+{
+    if ((count >= 127 && step > 0) || (count <= -127 && step < 0)) {
+        return count;
+    }
+    return (int8_t)(count + step);
+}
+
 static inline int8_t quadrature_step(uint8_t current, uint8_t *previous, int8_t *edges)
 {
     static const int8_t transitions[] = {
          0,  1, -1,  0, -1,  0,  0,  1,
          1,  0,  0, -1,  0, -1,  1,  0
     };
-    if ((current ^ *previous) == 3u) {
+    if (current > 3u || *previous > 3u || (current ^ *previous) == 3u) {
         *edges = 0;
     } else {
         *edges += transitions[(*previous << 2) | current];
