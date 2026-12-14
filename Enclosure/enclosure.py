@@ -29,6 +29,12 @@ WALL_BOTTOM = 20.35
 TIP_RADIUS = 7.40
 DIAL_CLEARANCE = .36
 BUTTON_STROKE = .48
+# Preserve the carrier datum and screw engagement with the routed four-layer PCB.
+MAIN_THICKNESS = 1.57
+TRAY_TOP = -4.00
+SPACER_HEIGHT = -TRAY_TOP - MAIN_THICKNESS
+SPACER_RADIUS = 1.45
+TAIL_LIMIT = 1.00
 
 
 def block(x0, x1, y0, y1, z0, z1):
@@ -202,7 +208,8 @@ def coin_screw():
 
 
 def spacer():
-    return cut(cylinder(1.68, -4.0, -1.0), cylinder(.96, -4.10, -.90))
+    return cut(cylinder(SPACER_RADIUS, TRAY_TOP, -MAIN_THICKNESS),
+               cylinder(.96, TRAY_TOP-.10, -MAIN_THICKNESS+.10))
 
 
 def display_riser():
@@ -214,9 +221,9 @@ def display_riser():
 
 def references():
     pcb_path = [(-21,-18.7),(21,-18.7),(21,13.7),(8.75,13.7),(8.75,18.7),(-8.75,18.7),(-8.75,13.7),(-21,13.7)]
-    pcb = cq.Workplane('XY', origin=(0, 0, -1)).polyline(pcb_path).close().extrude(1.0).val()
-    tray = block(-19.25, 19.25, -16.75, 13.25, -4.8, -4.0)
-    pcb = cut(pcb, *(cylinder(.90, -1.2, .15, xy) for xy in HOLES))
+    pcb = cq.Workplane('XY', origin=(0, 0, -MAIN_THICKNESS)).polyline(pcb_path).close().extrude(MAIN_THICKNESS).val()
+    tray = block(-19.25, 19.25, -16.75, 13.25, TRAY_TOP-.8, TRAY_TOP)
+    pcb = cut(pcb, *(cylinder(.90, -MAIN_THICKNESS-.20, .15, xy) for xy in HOLES))
     tray = cut(tray, *(cylinder(.90, -4.95, -3.85, xy) for xy in HOLES))
     displays = [block(x - 6.35, x + 6.35, DISPLAY_Y - 8.89, DISPLAY_Y + 8.89,
                       DISPLAY_SEAT, DISPLAY_FACE) for x in DISPLAY_CENTERS]
@@ -229,9 +236,9 @@ def references():
             section = cq.Workplane('XY', origin=(px, py, .20)).circle(.80).val()
             sleeves.append(cq.Solid.extrudeLinear(section, [],
                            cq.Vector(0, DISPLAY_SHIFT, DISPLAY_SEAT - .20)))
-            led_drills.append(cylinder(.50, -1.10, .10, (px, py)))
+            led_drills.append(cylinder(.50, -MAIN_THICKNESS-.10, .10, (px, py)))
         wiring.append(cq.Compound.makeCompound(sleeves))
-        led_tails.append(cq.Compound.makeCompound([cylinder(.55, -2.0, -1.0, pin) for pin in pins]))
+        led_tails.append(cq.Compound.makeCompound([cylinder(.55, -MAIN_THICKNESS-TAIL_LIMIT, -MAIN_THICKNESS, pin) for pin in pins]))
     pcb = cut(pcb, *led_drills)
     encoders = [block(x - 6.25, x + 6.25, y - 6.70, y + 6.70, 0, 6.50) for x,y in DIALS]
     bushings = [cylinder(3.50, 6.50, 11.50, xy) for xy in DIALS]
@@ -258,6 +265,19 @@ def nominal_fit(parts, refs):
     for name, shape in parts.items():
         assert len(shape.Solids()) == 1 and shape.isValid(), name
 
+    assert abs(parts['spacer'].BoundingBox().zlen - SPACER_HEIGHT) < .001
+    assert abs(refs['pcb'].BoundingBox().zlen - MAIN_THICKNESS) < .001
+    for i, xy in enumerate(HOLES, 1):
+        ring = parts['spacer'].translate((*xy, 0))
+        for name in ('pcb', 'tray'):
+            board = refs[name]
+            clear(f'spacer {i} to {name}', ring, board, .0001)
+            assert ring.distance(board) < .0001
+        clear(f'spacer {i} to housing', ring, parts['housing'], .0001)
+    assert SPACER_HEIGHT > TAIL_LIMIT
+    report['main PCB thickness (mm)'] = MAIN_THICKNESS
+    report['carrier spacer height (mm)'] = round(SPACER_HEIGHT, 3)
+    report['tail plane to carrier (mm)'] = round(SPACER_HEIGHT-TAIL_LIMIT, 3)
     shell = parts['housing']
     door = parts['rear_door']
     for x0, x1 in ((-21.77, -21.45), (21.45, 21.77)):

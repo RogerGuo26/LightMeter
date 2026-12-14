@@ -44,7 +44,8 @@ def build(board_step):
         lower = case.block(x-1.24,x+1.24,y-7.75,y+7.75,0,2.54)
         pins = [case.block(x-PIN_HALF,x+PIN_HALF,y+dy-PIN_HALF,y+dy+PIN_HALF,2.50,POST) for dy in PIN_STEPS]
         headers.append(case.fuse(lower,*pins))
-        tails.extend(case.cylinder(.55,-2.0,-1.0,(x,y+dy)) for dy in PIN_STEPS)
+        tails.extend(case.cylinder(.55,-case.MAIN_THICKNESS-case.TAIL_LIMIT,
+                                   -case.MAIN_THICKNESS,(x,y+dy)) for dy in PIN_STEPS)
 
     report = {}
     def clear(name, first, second):
@@ -79,6 +80,9 @@ def build(board_step):
 
     assert 4.34 < POST - MOUTH - .45 < POST - MOUTH + .45 < 7.24
     report.update({
+        "main PCB thickness (mm)": case.MAIN_THICKNESS,
+        "carrier spacer height (mm)": round(case.SPACER_HEIGHT, 3),
+        "tail plane to carrier (mm)": round(cq.Compound.makeCompound(tails).distance(refs["tray"]),3),
         "display recess (mm)": round(case.CONTROL_FACE-case.DISPLAY_FACE,2),
         "adapter PCB dimensions (mm)": [39.44,16.55,1.00],
         "adapter underside above main PCB (mm)": BOTTOM,
