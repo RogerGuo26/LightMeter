@@ -20,6 +20,9 @@
   "display 2 clearance to full dial rotation": 0.0,
   "display 3 rear insertion": 0.0,
   "display 3 clearance to full dial rotation": 0.0,
+  "main PCB thickness (mm)": 1.57,
+  "carrier spacer height (mm)": 2.43,
+  "tail plane to carrier (mm)": 1.43,
   "display recess (mm)": 0.5,
   "adapter PCB dimensions (mm)": [
     39.44,
