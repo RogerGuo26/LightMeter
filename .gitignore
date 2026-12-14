@@ -21,3 +21,5 @@ __pycache__/
 !/PIC Code/LightMeter.X/dist/default/production/
 /PIC Code/LightMeter.X/dist/default/production/*
 !/PIC Code/LightMeter.X/dist/default/production/LightMeter.X.production.hex
+
+/build-pic/
