@@ -34,10 +34,10 @@
   "minimum rear insertion allowance to shell (mm)": 0.06,
   "minimum spacer to socket tail clearance (mm)": 0.38,
   "minimum display to turning dial clearance with package allowance (mm)": 0.26,
-  "socket insertion (mm)": 5.96,
+  "socket insertion (mm)": 5.84,
   "socket insertion with stack allowance (mm)": [
-    5.51,
-    6.41
+    5.39,
+    6.29
   ],
   "pin tip to adapter underside (mm)": 1.53
 }

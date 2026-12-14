@@ -13,7 +13,7 @@ import enclosure as case
 
 
 BOTTOM = case.DISPLAY_SEAT - 1.00
-SOCKET_HEIGHT = 7.49
+SOCKET_HEIGHT = 7.37  # Samtec SSM catalogue, -SV. Verify assembled height.
 MOUTH = BOTTOM - SOCKET_HEIGHT
 POST = 2.54 + 11.43
 PIN_HALF = .635 / 2

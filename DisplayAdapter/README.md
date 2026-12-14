@@ -23,7 +23,7 @@
 ## 检查结果
 
 - **布线。** 36 路逐脚贯通，线宽 0.30 mm，最小设计线距 0.22 mm。KiCad 10 DRC 未连接项为 0，有 36 项排除。36 处点阵通孔位于背面排母院落内，工程按具体焊孔逐项排除这类提示，装配依赖第一步的齐平处理。[DRC 记录](DisplayAdapter-drc.json)
-- **装配。** 转接板正面距主板正面 **16.50 mm**，点阵发光面距外壳正面 **0.50 mm**。板边距壳体最近 **0.21 mm**，装入检查按每边多留 0.15 mm 后仍有 **0.06 mm** 净空。含点阵尺寸余量时，模块到旋钮完整回转包络最近 **0.26 mm**。排针插入深度 **5.96 mm**，按堆叠量 ±0.45 mm 校核为 **5.51–6.41 mm**，处于排母顶部插入规格 **4.34–7.24 mm** 内。[STEP 装配](LightMeter-DisplayAdapter-Assembly.step) · [间隙记录](Assembly-fit.json) · [排母插入规格](https://suddendocs.samtec.com/catalog_english/ssm_sm.pdf)
+- **装配。** 转接板正面距主板正面 **16.50 mm**，点阵发光面距外壳正面 **0.50 mm**。板边距壳体最近 **0.21 mm**，装入检查按每边多留 0.15 mm 后仍有 **0.06 mm** 净空。含点阵尺寸余量时，模块到旋钮完整回转包络最近 **0.26 mm**。按 Samtec 目录的 SV 排母高度 7.37 mm，排针插入深度 **5.84 mm**，按堆叠量 ±0.45 mm 校核为 **5.39–6.29 mm**，处于排母顶部插入规格 **4.34–7.24 mm** 内。[STEP 装配](LightMeter-DisplayAdapter-Assembly.step) · [间隙记录](Assembly-fit.json) · [排母插入规格](https://suddendocs.samtec.com/catalog_english/ssm_sm.pdf)
 
 首件需确认旋钮回转、实际板间高度、转接板焊脚齐平度及六条排母同时插接的手感。此装配使用本目录的 STEP 和限高隔块。
 
