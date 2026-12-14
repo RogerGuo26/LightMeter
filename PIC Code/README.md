@@ -1,17 +1,16 @@
-# LightMeter PIC18F57Q43 固件
+# LightMeter PIC18F57Q43 试验固件
 
-在 MPLAB X 打开 [LightMeter.X 工程目录](LightMeter.X/)。目标器件为 **PIC18F57Q43**，使用 XC8 3.10 和 PIC18F-Q DFP 1.30.487。
+**尚未用样机校准，不能保证照片曝光准确。** 本分支的 [HEX](LightMeter.X/dist/default/production/LightMeter.X.production.hex) 由 XC8 3.10 免费版和 PIC18F-Q DFP 1.30.487 编译。MPLAB 目录名 production 只表示编译配置。原始版本可在主分支查看。
 
-## 烧录与操作
+## 烧录和使用
 
-1. 在 MPLAB X IDE 或 IPE 选择 PIC18F57Q43，通过 **J1 ICSP** 接现有编程器。J1 从 1 脚起依次为 **MCLR/VPP、VDD/VBAT、GND、PGD、PGC、NC**。按板上 1 脚方向插接。使用编程器供电时取下纽扣电池，并将目标供电设为约 **3.0 V**。[Microchip ICSP 引脚](https://onlinedocs.microchip.com/oxy/GUID-7244BD9E-076E-48B8-9A62-5A6E99D30130-en-US-10/GUID-15D784A6-E9F1-447F-9091-D1C09FD074C4.html)
-2. 在 IPE 加载 [生产 HEX](LightMeter.X/dist/default/production/LightMeter.X.production.hex) 后执行 Program 和 Verify。使用 IDE 时也可执行 Make and Program Device。
-3. 上电后按一下电源键唤醒。左旋钮选光圈，右旋钮选 ISO。转动时显示设定值，ISO 值上方带短横。约 1 秒后恢复显示推荐快门。显示 `125` 表示 **1/125 s**，`2s` 表示 **2 秒**。再次按电源键或闲置 30 秒，进入休眠。初始设置为 **f/5.6、ISO 100**，休眠保留本次设置。
+1. 使用 MPLAB X 打开 [LightMeter.X](LightMeter.X/) 或用 IPE 选择 PIC18F57Q43。J1 的 1 至 6 脚依次为 MCLR/VPP、VBAT、GND、PGD、PGC、NC。接外部电源或编程器之前必须取下 CR2450N。只用一路约 3.0 V 供电，绝对不能给 U2 施加 5 V。烧录后执行 Verify。
+2. 短按开机连续采样。左旋钮选光圈，右旋钮选 ISO，上方短横表示 ISO。约 1 秒后回到快门页面。初始 f/5.6、ISO 100。显示 `125` 代表 1/125 秒，`2` 代表 1/2 秒，`2s` 代表 2 秒。采样时屏幕会短暂熄灭。再次按键或闲置 30 秒休眠，设置保留到断电。
+3. **测光孔与屏幕在同一面。** 开机时长按至出现 `---` 再松开，立即移开手指，让开孔对准场景约一秒。松手后延时约 0.6 秒测一次。底部短横表示读数已锁定，可转回查看或调整光圈和 ISO。需要重新测量时先关机再开机。屏幕朝自己时不能连续测到前方景物。
+4. `LO` 表示小于暂定的 0.070 lux 传感器下限或需超过 30 秒，`HI` 表示过载或需快于 1/8000 秒。`ERR` 表示识别、总线、超时、重复计数或校验失败。锁定模式也会锁定错误提示，不能把它当作上一次读数。
 
-`LO` 表示曝光需要超过 30 秒，`HI` 表示需要快于 1/8000 秒或传感器过量程，`ERR` 表示传感器通信或校验失败。采样时点阵短暂熄灭。
+## 校准和维护
 
-## 测光校准
+OPT4001DTSR 位于相机上，测到的是经过开孔后到达感光面的照度。程序以开孔几何推算场景亮度，再计算曝光。当前 `LIGHT_CAL_GAIN=1.0f` 是待测初值，不能照搬旧公式的增益。参见[校准规程](../docs/CALIBRATION_PROTOCOL.md)及[复现步骤](../docs/VERIFICATION_REPORT.md)。带 `-DMETER_DIAGNOSTICS` 的单独编译版本可在 MPLAB 读取 `meter_sample`，无需增设串口。
 
-OPT4001DTSR 使用 I²C 地址 0x44，固件读取内置 ADC 的尾数和指数，校验 CRC，再换算为 lux。快门计算以 `t = 250 × N² / (lux × ISO × LIGHT_CAL_GAIN)` 为起点，按曝光档位取最近的整档快门。当前校准增益为 **1.0**。装壳后用同一场景、相同 ISO 和光圈对照参考反射式测光表，按 **当前增益 ×（本机未取整曝光时间 ÷ 参考曝光时间）** 更新 [meter.h](LightMeter.X/meter.h) 的 `LIGHT_CAL_GAIN`。快门取整前的曝光时间可由上式和传感器原始 lux 算出。开孔和光路会影响校准结果。[TI OPT4001 数据手册](https://www.ti.com/lit/ds/symlink/opt4001.pdf)
-
-固件的 GPIO 和休眠逻辑在 [main.c](LightMeter.X/main.c)。重新生成 MCC 文件时需保留 8 MHz 时钟、内部振荡器配置、Timer0 中断入口和 I²C 超时清理。旋钮方向可在 `AP_DIRECTION` 和 `ISO_DIRECTION` 中反转。
+重新生成 MCC 时核对 8 MHz 时钟、配置位、RC3/RC4、Timer0 中断入口，以及 i2c1.c 中的超时清理、长度和指针保护。首次试装核对旋钮方向，必要时在 main.c 改 AP_DIRECTION 或 ISO_DIRECTION。
