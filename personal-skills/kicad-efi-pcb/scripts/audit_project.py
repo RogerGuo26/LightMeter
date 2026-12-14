@@ -79,6 +79,24 @@ def fingerprint(path):
             'mtime_ns': path.stat().st_mtime_ns}
 
 
+def stackup_entries(root):
+    # KiCad 10 repeats material/thickness after each bare addsublayer token.
+    for layer in kids(first(first(root, 'setup'), 'stackup'), 'layer'):
+        sheets = [[]]
+        for item in layer[2:]:
+            if item == 'addsublayer':
+                sheets.append([])
+            else:
+                sheets[-1].append(item)
+        for index, fields in enumerate(sheets):
+            entry = {'layer': layer[1], 'type': val(layer, 'type')}
+            if len(sheets) > 1:
+                entry['sublayer'] = index + 1
+            for key in ('thickness', 'material', 'epsilon_r', 'loss_tangent'):
+                entry[key] = val([None, *fields], key)
+            yield entry
+
+
 def inspect(board_path):
     board_path = Path(board_path).resolve()
     root = parse(board_path.read_text(encoding='utf-8-sig'))
@@ -96,9 +114,7 @@ def inspect(board_path):
     facts['copper_layers'] = [x[1] for x in first(root, 'layers')[1:]
                               if isinstance(x, list) and len(x) > 1 and x[1].endswith('.Cu')]
     facts['copper_layer_count'] = len(facts['copper_layers'])
-    facts['stackup'] = [{'layer': x[1]} | {
-        k: val(x, k) for k in ('type', 'thickness', 'material', 'epsilon_r', 'loss_tangent')}
-        for x in kids(first(first(root, 'setup'), 'stackup'), 'layer')]
+    facts['stackup'] = list(stackup_entries(root))
     settings = pro.get('board', {}).get('design_settings', {})
     facts['saved_rules'] = settings.get('rules', {})
     facts['saved_rule_severities'] = settings.get('rule_severities', {})
@@ -133,6 +149,8 @@ def inspect(board_path):
             'pads': [{
                 'number': p[1], 'type': p[2], 'shape': p[3],
                 'net': net_name(p, codes), 'local_position_mm': coords(p),
+                'rotation_deg': float(first(p, 'at')[3]) if len(first(p, 'at')) > 3 else 0,
+                'roundrect_rratio': float(val(p, 'roundrect_rratio', '0')),
                 'size_mm': coords(p, 'size'), 'drill': first(p, 'drill')[1:],
                 'layers': first(p, 'layers')[1:], 'zone_connect': val(p, 'zone_connect'),
             } for p in kids(fp, 'pad')],
