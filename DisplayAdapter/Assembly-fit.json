@@ -20,6 +20,9 @@
   "display 2 clearance to full dial rotation": 0.0,
   "display 3 rear insertion": 0.0,
   "display 3 clearance to full dial rotation": 0.0,
+  "main PCB thickness (mm)": 1.57,
+  "carrier spacer height (mm)": 2.43,
+  "tail plane to carrier (mm)": 1.43,
   "display recess (mm)": 0.5,
   "adapter PCB dimensions (mm)": [
     39.44,
@@ -31,10 +34,10 @@
   "minimum rear insertion allowance to shell (mm)": 0.06,
   "minimum spacer to socket tail clearance (mm)": 0.38,
   "minimum display to turning dial clearance with package allowance (mm)": 0.26,
-  "socket insertion (mm)": 5.96,
+  "socket insertion (mm)": 5.84,
   "socket insertion with stack allowance (mm)": [
-    5.51,
-    6.41
+    5.39,
+    6.29
   ],
   "pin tip to adapter underside (mm)": 1.53
 }

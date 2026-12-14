@@ -306,14 +306,29 @@ void I2C1_ERROR_ISR(void)
 
 void I2C1_RX_ISR(void)
 {   
-    *i2c1Status.readPtr = I2C1RXB;
-    i2c1Status.readPtr++;
+    // A late IRQ after an aborted transfer must not touch a caller's stack.
+    if (!i2c1Status.busy || !i2c1Status.readPtr || !i2c1Status.readLength)
+    {
+        (void)I2C1RXB;
+        i2c1Status.errorState = I2C_ERROR_BUS_COLLISION;
+        I2C1_Close();
+        return;
+    }
+    *i2c1Status.readPtr++ = I2C1RXB;
+    --i2c1Status.readLength;
 }
 
 void I2C1_TX_ISR(void)
 {
-    I2C1TXB = *i2c1Status.writePtr;
-    i2c1Status.writePtr++;
+    if (!i2c1Status.busy || !i2c1Status.writePtr || !i2c1Status.writeLength)
+    {
+        PIE7bits.I2C1TXIE = 0;
+        i2c1Status.errorState = I2C_ERROR_BUS_COLLISION;
+        I2C1_Close();
+        return;
+    }
+    I2C1TXB = *i2c1Status.writePtr++;
+    --i2c1Status.writeLength;
 
 }
 
@@ -345,6 +360,12 @@ static void I2C1_WriteStart(void)
 
 static void I2C1_Close(void)
 {
+    // Do not report success for a premature STOP or a short read.
+    if (i2c1Status.busy && (i2c1Status.writeLength || i2c1Status.readLength)
+        && i2c1Status.errorState == I2C_ERROR_NONE)
+    {
+        i2c1Status.errorState = I2C_ERROR_DATA_NACK;
+    }
     i2c1Status.busy = false;
     i2c1Status.address = 0xFF;
     i2c1Status.writePtr = NULL;

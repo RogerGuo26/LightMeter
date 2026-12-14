@@ -1,4 +1,13 @@
 {
+  "spacer 1 to pcb": 0.0,
+  "spacer 1 to tray": 0.0,
+  "spacer 1 to housing": 0.0,
+  "spacer 2 to pcb": 0.0,
+  "spacer 2 to tray": 0.0,
+  "spacer 2 to housing": 0.0,
+  "main PCB thickness (mm)": 1.57,
+  "carrier spacer height (mm)": 2.43,
+  "tail plane to carrier (mm)": 1.43,
   "housing to pcb": 0.0,
   "rear door to pcb": 0.0,
   "housing to tray": 0.0,
